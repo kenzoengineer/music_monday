@@ -20,7 +20,17 @@ const trackIdOf = (link: string) => link.match(/\/track\/([a-zA-Z0-9]+)/)?.[1];
 
 export const genresOf = (link: string): string[] => {
   const trackId = trackIdOf(link);
-  return trackId ? GENRES[trackId]?.genres ?? [] : [];
+  return trackId ? (GENRES[trackId]?.genres ?? []) : [];
+};
+
+export const countGenres = (entries: Entry[]) => {
+  const counts: Record<string, number> = {};
+  for (const entry of entries) {
+    for (const genre of genresOf(entry.song)) {
+      counts[genre] = (counts[genre] ?? 0) + 1;
+    }
+  }
+  return counts;
 };
 
 export const linkToEmbedLink = (link: string) => {

@@ -1,19 +1,10 @@
 import { NAME_BG_COLOR, NAME_TEXT_COLOR } from "../colors";
-import { genresOf } from "../script";
+import { countGenres } from "../script";
 import type { Entry, GenericPaneProps, Name } from "../types";
+import GenreMap from "./GenreMap";
 
 const NAMES: Name[] = ["Ken", "Andrew", "Artom", "Kevin", "Souren"];
 const TOP_N = 5;
-
-const countGenres = (entries: Entry[]) => {
-  const counts: Record<string, number> = {};
-  for (const entry of entries) {
-    for (const genre of genresOf(entry.song)) {
-      counts[genre] = (counts[genre] ?? 0) + 1;
-    }
-  }
-  return counts;
-};
 
 const topGenres = (entries: Entry[]) =>
   Object.entries(countGenres(entries))
@@ -162,54 +153,59 @@ const Profiles = ({ entries }: GenericPaneProps) => {
     ).length;
 
   return (
-    <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3 max-md:w-full">
-      {NAMES.map((name) => {
-        const submitted = submittedBy(name);
-        // the judge is whoever didn't submit that week
-        const picks = Object.values(weeks)
-          .filter((week) => !week.some((e) => e.name === name))
-          .flatMap((week) => week.filter((e) => e.winner));
-        const wins = submitted.filter((e) => e.winner).length;
-        // rows within a week are in the order songs were submitted
-        const avgPlace =
-          submitted.reduce((sum, e) => sum + weeks[e.date].indexOf(e) + 1, 0) /
-          submitted.length;
-        const similar = NAMES.filter((other) => other !== name)
-          .map((other): [Name, number, number] => [
-            other,
-            cosineSimilarity(genreVectors[name], genreVectors[other]),
-            votesBetween(name, other),
-          ])
-          .sort((a, b) => b[1] - a[1]);
+    <div className="flex flex-col gap-4 max-md:w-full">
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3 max-md:w-full">
+        {NAMES.map((name) => {
+          const submitted = submittedBy(name);
+          // the judge is whoever didn't submit that week
+          const picks = Object.values(weeks)
+            .filter((week) => !week.some((e) => e.name === name))
+            .flatMap((week) => week.filter((e) => e.winner));
+          const wins = submitted.filter((e) => e.winner).length;
+          // rows within a week are in the order songs were submitted
+          const avgPlace =
+            submitted.reduce(
+              (sum, e) => sum + weeks[e.date].indexOf(e) + 1,
+              0,
+            ) / submitted.length;
+          const similar = NAMES.filter((other) => other !== name)
+            .map((other): [Name, number, number] => [
+              other,
+              cosineSimilarity(genreVectors[name], genreVectors[other]),
+              votesBetween(name, other),
+            ])
+            .sort((a, b) => b[1] - a[1]);
 
-        return (
-          <ProfileCard
-            key={name}
-            title={name}
-            titleColor={NAME_TEXT_COLOR[name]}
-            barColor={NAME_BG_COLOR[name]}
-            stats={[
-              `${submitted.length} submitted · ${wins} wins · ${picks.length} weeks judged`,
-              `average submission place ${
-                Number.isNaN(avgPlace) ? "-" : avgPlace.toFixed(1)
-              } of 4`,
-            ]}
-            submitted={submitted}
-            picks={picks}
-            similar={similar}
-          />
-        );
-      })}
-      <ProfileCard
-        title="Everyone"
-        titleColor="text-zinc-50"
-        barColor="bg-zinc-400"
-        stats={[
-          `${entries.length} submitted · ${Object.keys(weeks).length} weeks`,
-        ]}
-        submitted={entries}
-        picks={winners}
-      />
+          return (
+            <ProfileCard
+              key={name}
+              title={name}
+              titleColor={NAME_TEXT_COLOR[name]}
+              barColor={NAME_BG_COLOR[name]}
+              stats={[
+                `${submitted.length} submitted · ${wins} wins · ${picks.length} weeks judged`,
+                `average submission place ${
+                  Number.isNaN(avgPlace) ? "-" : avgPlace.toFixed(1)
+                } of 4`,
+              ]}
+              submitted={submitted}
+              picks={picks}
+              similar={similar}
+            />
+          );
+        })}
+        <ProfileCard
+          title="Everyone"
+          titleColor="text-zinc-50"
+          barColor="bg-zinc-400"
+          stats={[
+            `${entries.length} submitted · ${Object.keys(weeks).length} weeks`,
+          ]}
+          submitted={entries}
+          picks={winners}
+        />
+      </div>
+      <GenreMap entries={entries} />
     </div>
   );
 };

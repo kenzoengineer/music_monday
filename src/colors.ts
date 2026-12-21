@@ -15,3 +15,12 @@ export const NAME_BG_COLOR: Record<Name, string> = {
   Andrew: "bg-red-600",
   Souren: "bg-yellow-600",
 };
+
+// for svg fills, these resolve because the bg classes above are in use
+export const NAME_FILL: Record<Name, string> = {
+  Ken: "var(--color-lime-600)",
+  Kevin: "var(--color-cyan-600)",
+  Artom: "var(--color-violet-600)",
+  Andrew: "var(--color-red-600)",
+  Souren: "var(--color-yellow-600)",
+};
