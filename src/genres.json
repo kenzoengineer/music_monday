@@ -1,0 +1,4823 @@
+{
+  "010b7ratgDLYeyd2RWYlhB": {
+    "artist": "HITGS",
+    "deezer_artist": "HITGS",
+    "deezer_genres": [
+      "Asian Music",
+      "Electro"
+    ],
+    "deezer_id": 3384667971,
+    "deezer_title": "GROSS",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "GROSS"
+  },
+  "02sy7FAs8dkDNYsHp4Ul3f": {
+    "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee, KPop Demon Hunters Cast",
+    "deezer_artist": "Saja Boys",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3412534561,
+    "deezer_title": "Soda Pop",
+    "genres": [
+      "K-Pop",
+      "Films/Games"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Soda Pop"
+  },
+  "03AnzlzStcTSuyUftozMDV": {
+    "artist": "Fozzie, Kermit",
+    "deezer_artist": "Fozzie",
+    "deezer_id": 69703333,
+    "deezer_title": "Movin' Right Along (From \"The Muppet Movie\"/Soundtrack Version)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Movin' Right Along - From \"The Muppet Movie\"/Soundtrack Version"
+  },
+  "03T80oXVhmPbkwtHAp3jiW": {
+    "artist": "Kocchi no Kento",
+    "deezer_artist": "Kocchi no Kento",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2302297875,
+    "deezer_title": "DONGURIGAME",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "DONGURIGAME"
+  },
+  "04jnKdkG0bWvSS8jzSPiEY": {
+    "artist": "maybemochas",
+    "deezer_genres": [],
+    "genres": [
+      "Films/Games"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Ralsei's Lullaby"
+  },
+  "06Ap3Vr9IYCXMDLnf8Xyl4": {
+    "artist": "Lime",
+    "deezer_artist": "Lime",
+    "deezer_genres": [],
+    "deezer_id": 1818118417,
+    "deezer_title": "VIIIbit Explorer",
+    "genres": [
+      "Films/Games",
+      "Electro"
+    ],
+    "guess": true,
+    "match": "loose",
+    "source": "manual",
+    "title": "VIIIbit Explorer"
+  },
+  "075HUD50Nuea3rNaABIsNZ": {
+    "artist": "tuki.",
+    "deezer_artist": "tuki.",
+    "deezer_id": 2438786935,
+    "deezer_title": "晩餐歌 - Bansanka",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "晩餐歌 - Bansanka"
+  },
+  "0987DbecQ3zp81dhOQWOs5": {
+    "artist": "C418",
+    "deezer_artist": "C418",
+    "deezer_id": 3765727542,
+    "deezer_title": "Blocks",
+    "genres": [
+      "Electro",
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Blocks"
+  },
+  "0EutO8eIifehG8BZcHX3hB": {
+    "artist": "Nickelodeon",
+    "deezer_artist": "Nickelodeon",
+    "deezer_id": 2546259972,
+    "deezer_title": "Shiny Teeth (Sped Up)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Shiny Teeth"
+  },
+  "0FG2b0oSaNkQDMOLOYDsGZ": {
+    "artist": "KANKAN, RuLu",
+    "deezer_artist": "KANKAN",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1906596617,
+    "deezer_title": "Battou",
+    "genres": [
+      "J-Rock",
+      "J-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Battou"
+  },
+  "0Gp8MWnUzS5V2lvTr25c2A": {
+    "artist": "Hoshimachi Suisei",
+    "deezer_artist": "Hoshimachi Suisei",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2927925491,
+    "deezer_title": "BIBBIDIBA",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "artist",
+    "source": "manual",
+    "title": "ビビデバ"
+  },
+  "0IjdXwCEhZR7JIwq6Za8j5": {
+    "artist": "The Long Faces",
+    "deezer_artist": "The Long Faces",
+    "deezer_id": 4278793092,
+    "deezer_title": "Jane!",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Jane!"
+  },
+  "0J2p4KYdr6Mg4ET6JPlbe1": {
+    "artist": "ABBA",
+    "deezer_artist": "ABBA",
+    "deezer_id": 884033,
+    "deezer_title": "Super Trouper",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Super Trouper"
+  },
+  "0K4wO2geRHyeQGNUKD6fRu": {
+    "artist": "Cafuné, Riovaz",
+    "deezer_genres": [],
+    "genres": [
+      "Indie Pop",
+      "Alternative"
+    ],
+    "guess": true,
+    "match": null,
+    "source": "manual",
+    "title": "Temporary Lover (feat. Riovaz)"
+  },
+  "0MInFHXmAp4DTn1dmJpH32": {
+    "artist": "Kairikibear, SEGA GAME MUSIC, Hatsune Miku",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "最愛人生ランナー (feat. 初音ミク)"
+  },
+  "0NNBwSrKVJWypPveGkujoA": {
+    "artist": "Stuart Chatwood",
+    "deezer_artist": "Stuart Chatwood",
+    "deezer_id": 2492376411,
+    "deezer_title": "The Winding Valley (Abridged)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "The Winding Valley (Abridged)"
+  },
+  "0P2Dxoy0mdzM9NlFQoLZbc": {
+    "artist": "Gorillaz, Snoop Dogg, Jamie Principle",
+    "deezer_artist": "Gorillaz",
+    "deezer_id": 517538272,
+    "deezer_title": "Hollywood (feat. Snoop Dogg & Jamie Principle)",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Hollywood (feat. Snoop Dogg & Jamie Principle)"
+  },
+  "0PrtYqs8UySOJvKIYPbUrC": {
+    "artist": "柊マグネタイト",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid",
+      "Films/Games"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Realize"
+  },
+  "0QRO8Mz2U4nXKBnFybworx": {
+    "artist": "The Steeldrivers",
+    "deezer_artist": "The SteelDrivers",
+    "deezer_id": 727540412,
+    "deezer_title": "Heaven Sent",
+    "genres": [
+      "Country"
+    ],
+    "match": "exact",
+    "title": "Heaven Sent"
+  },
+  "0UOG0zUn7t8m8QcxfzR7AH": {
+    "artist": "Bleachers",
+    "deezer_artist": "Bleachers",
+    "deezer_id": 3059583721,
+    "deezer_title": "Merry Christmas, Please Don't Call",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Merry Christmas, Please Don't Call"
+  },
+  "0XkZmBCCcdMY0EPY8ij6Gb": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 2954912591,
+    "deezer_title": "Slim Pickins",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Slim Pickins"
+  },
+  "0Yz3F0UGDibDe8uU69zmjn": {
+    "artist": "Heize, DEAN, dj friz",
+    "deezer_artist": "Heize",
+    "deezer_genres": [],
+    "deezer_id": 1767410617,
+    "deezer_title": "And July (Feat. DEAN & DJ Friz)",
+    "genres": [
+      "K-Hip Hop/R&B"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "And July"
+  },
+  "0a7BloCiNzLDD9qSQHh5m7": {
+    "artist": "Fall Out Boy",
+    "deezer_artist": "Fall Out Boy",
+    "deezer_id": 1138246,
+    "deezer_title": "Dance, Dance",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Dance, Dance"
+  },
+  "0aB0v4027ukVziUGwVGYpG": {
+    "artist": "Kendrick Lamar, Lefty Gunplay",
+    "deezer_artist": "Kendrick Lamar",
+    "deezer_id": 3106586681,
+    "deezer_title": "tv off",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "tv off (feat. lefty gunplay)"
+  },
+  "0avGJHXsqHQfFloHTCbcwb": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1560786972,
+    "deezer_title": "I Need U",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "I Need U - Urban Mix"
+  },
+  "0bRNszTbTFLNlunAeh7eom": {
+    "artist": "ZZ Top",
+    "deezer_artist": "ZZ Top",
+    "deezer_id": 3788398272,
+    "deezer_title": "Sharp Dressed Man (Remastered 2008)",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Sharp Dressed Man (2008 Remaster)"
+  },
+  "0dAb8TY433dl3ZfXYCLE19": {
+    "artist": "Taylor Swift",
+    "deezer_artist": "Taylor Swift",
+    "deezer_id": 2512293221,
+    "deezer_title": "All You Had To Do Was Stay (Taylor's Version)",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "All You Had To Do Was Stay"
+  },
+  "0dCk0tKHei4PtsMZDrq01K": {
+    "artist": "Kero Kero Bonito",
+    "deezer_artist": "Kero Kero Bonito",
+    "deezer_id": 1898939717,
+    "deezer_title": "Break",
+    "genres": [
+      "Dance",
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Break"
+  },
+  "0fK7ie6XwGxQTIkpFoWkd1": {
+    "artist": "JENNIE",
+    "deezer_artist": "JENNIE",
+    "deezer_genres": [
+      "Asian Music",
+      "Pop"
+    ],
+    "deezer_id": 3262816591,
+    "deezer_title": "like JENNIE",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "like JENNIE"
+  },
+  "0gBlPhTZaqY06DHCL9V7W5": {
+    "artist": "Laufey",
+    "deezer_artist": "Laufey",
+    "deezer_id": 3513670721,
+    "deezer_title": "Mr. Eclectic",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Mr. Eclectic"
+  },
+  "0iJcPJecOumcbzWkPFL9zl": {
+    "artist": "Seireki13ya",
+    "deezer_artist": "Seireki13ya",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2864606862,
+    "deezer_title": "Pastelphose (metonymy 13 parallel Ver.)",
+    "genres": [
+      "J-Pop",
+      "Electro"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Pastelphose"
+  },
+  "0jM8PK7KkKPOj2Nz7t9Bm3": {
+    "artist": "Good Kid",
+    "deezer_artist": "Good Kid",
+    "deezer_id": 2632271532,
+    "deezer_title": "Premier Inn",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Premier Inn"
+  },
+  "0je57Uq5eTk1wrPzn9sWbl": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3529873551,
+    "deezer_title": "When Did You Get Hot?",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "When Did You Get Hot?"
+  },
+  "0jqHKVCKQfB0RNbQoILlOT": {
+    "artist": "ATLUS GAME MUSIC, Yumi Kawamura, 目黒将司",
+    "deezer_artist": "ATLUS GAME MUSIC",
+    "deezer_id": 3950403691,
+    "deezer_title": "Hypnos Tower",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "artist",
+    "title": "A Lone Prayer"
+  },
+  "0kEe2fSPW33NEYbAv1EkGS": {
+    "artist": "Farya Faraji",
+    "deezer_genres": [],
+    "genres": [
+      "Folk"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Whiskey in the Jar"
+  },
+  "0kdqcbwei4MDWFEX5f33yG": {
+    "artist": "Creepy Nuts",
+    "deezer_artist": "Creepy Nuts",
+    "deezer_id": 2580253682,
+    "deezer_title": "Bling-Bang-Bang-Born",
+    "genres": [
+      "Rap/Hip Hop",
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Bling-Bang-Bang-Born"
+  },
+  "0l2c67gYvWLmYkz8l1gbdn": {
+    "artist": "Daddy DJ, Chico & Tonio",
+    "deezer_artist": "Daddy DJ",
+    "deezer_id": 696667752,
+    "deezer_title": "Daddy DJ (Chico & Tonio Radio Edit / Remastered 2025)",
+    "genres": [
+      "Electro",
+      "Dance"
+    ],
+    "match": "exact",
+    "title": "Daddy DJ - Chico & Tonio Radio Edit / Remastered 2025"
+  },
+  "0lP4HYLmvowOKdsQ7CVkuq": {
+    "artist": "Thirty Seconds To Mars",
+    "deezer_artist": "Thirty Seconds To Mars",
+    "deezer_id": 3090875,
+    "deezer_title": "The Kill",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "The Kill"
+  },
+  "0leGjcgULCpL6qfSPYQmyJ": {
+    "artist": "美波",
+    "deezer_artist": "美波",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2618011052,
+    "deezer_title": "Hollowness",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "artist",
+    "source": "manual",
+    "title": "ホロネス"
+  },
+  "0n1jo6k1GUzyrcXW2aS0iL": {
+    "artist": "TAEYEON",
+    "deezer_artist": "TAEYEON",
+    "deezer_genres": [
+      "Asian Music",
+      "Pop"
+    ],
+    "deezer_id": 1418379852,
+    "deezer_title": "Weekend",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Weekend"
+  },
+  "0n2SEXB2qoRQg171q7XqeW": {
+    "artist": "Santana, Rob Thomas",
+    "deezer_artist": "Santana",
+    "deezer_id": 82241402,
+    "deezer_title": "Smooth (feat. Rob Thomas)",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Smooth (feat. Rob Thomas)"
+  },
+  "0nD62ke95NJvAI8chsRjRg": {
+    "artist": "Christopher Larkin, Amelia Jones",
+    "deezer_artist": "Christopher Larkin",
+    "deezer_genres": [
+      "Classical"
+    ],
+    "deezer_id": 3495446631,
+    "deezer_title": "City of Tears",
+    "genres": [
+      "Films/Games",
+      "Classical"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "City of Tears"
+  },
+  "0nmhfTCZXU2cBJR53b6QZm": {
+    "artist": "passengerprincess",
+    "deezer_artist": "passengerprincess",
+    "deezer_id": 4297369652,
+    "deezer_title": "EVERLASTING",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "EVERLASTING"
+  },
+  "0psWDl3FJLx1QARN9XHqdK": {
+    "artist": "TOUCHED",
+    "deezer_artist": "Touched",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3807992672,
+    "deezer_title": "The Dawn Star",
+    "genres": [
+      "K-Indie",
+      "Rock"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "The Dawn Star"
+  },
+  "0u8OtSh3bMEJR26fPEKYw5": {
+    "artist": "Higher Brothers, Famous Dex",
+    "deezer_artist": "Higher Brothers",
+    "deezer_id": 483571222,
+    "deezer_title": "Made In China",
+    "genres": [
+      "Dance"
+    ],
+    "match": "exact",
+    "title": "Made In China"
+  },
+  "0vE1WglBbhmd5wDO49lcih": {
+    "artist": "Mrs. GREEN APPLE",
+    "deezer_artist": "Mrs. GREEN APPLE",
+    "deezer_id": 3760004362,
+    "deezer_title": "lulu.",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "lulu."
+  },
+  "0weAUscowxeqDtpCgtbpgp": {
+    "artist": "Will Smith",
+    "deezer_artist": "Will Smith",
+    "deezer_id": 626418,
+    "deezer_title": "Gettin' Jiggy Wit It",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Gettin' Jiggy Wit It"
+  },
+  "0wqeaDeaKq14IuQESPqBEJ": {
+    "artist": "Kuana Torres Kahele, Napua Greig, James Ford Murphy",
+    "deezer_artist": "Kuana Torres Kahele",
+    "deezer_id": 101503268,
+    "deezer_title": "Lava",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Lava"
+  },
+  "12bYYQaLqHliSXvRIYlq8G": {
+    "artist": "Bruno Mars",
+    "deezer_artist": "Bruno Mars",
+    "deezer_id": 3763842212,
+    "deezer_title": "I Just Might",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "I Just Might"
+  },
+  "12je8giC2S9smUHJ81tpiL": {
+    "artist": "Noah And The Whale",
+    "deezer_artist": "Noah And The Whale",
+    "deezer_id": 2161060,
+    "deezer_title": "5 Years Time",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "5 Years Time"
+  },
+  "12shJ1oIZnCG5ZZD8HjQVi": {
+    "artist": "PinocchioP",
+    "deezer_artist": "PINOCCHIOP",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1653812792,
+    "deezer_title": "Magical Girl and Chocolate",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Magical Girl and Chocolate"
+  },
+  "13bJwvX23jdkTE2Ga0WTDB": {
+    "artist": "StingingMeat5",
+    "deezer_genres": [],
+    "genres": [
+      "Films/Games"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Gang-Plank Galleon (Smash Ultimate)"
+  },
+  "14rWuS6yllHOdfZ8sZsZUj": {
+    "artist": "TWICE",
+    "deezer_artist": "TWICE",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1255928962,
+    "deezer_title": "Feel Special",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Feel Special"
+  },
+  "16GUMo6u3D2qo9a19AkYct": {
+    "artist": "Billy Joel",
+    "deezer_artist": "Billy Joel",
+    "deezer_id": 67943093,
+    "deezer_title": "Movin' Out (Anthony's Song)",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Movin' Out (Anthony's Song)"
+  },
+  "172zA5Yn0YzayQWvEJuGAm": {
+    "artist": "cinnamons, evening cinema",
+    "deezer_artist": "Cinnamons",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 953169682,
+    "deezer_title": "summertime",
+    "genres": [
+      "J-Pop",
+      "City Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "summertime"
+  },
+  "1A1XuDIYZxSKrQ6mzkWwAT": {
+    "artist": "Lorien Testard, Alice Duport-Percier",
+    "deezer_artist": "Lorien Testard",
+    "deezer_id": 3315246271,
+    "deezer_title": "Lumière",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Lumière"
+  },
+  "1BxfuPKGuaTgP7aM0Bbdwr": {
+    "artist": "Taylor Swift",
+    "deezer_artist": "Taylor Swift",
+    "deezer_id": 737967292,
+    "deezer_title": "Cruel Summer",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Cruel Summer"
+  },
+  "1CPZ5BxNNd0n0nF4Orb9JS": {
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+    "deezer_artist": "HUNTR/X",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3412534581,
+    "deezer_title": "Golden",
+    "genres": [
+      "K-Pop",
+      "Films/Games"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Golden"
+  },
+  "1Ck0LiajnB01NfOneg0sNO": {
+    "artist": "MIMI, Kasane Teto",
+    "deezer_artist": "Mimi",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3753325672,
+    "deezer_title": "TRICK HEART (feat. KASANE TETO)",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "TRICK HEART (feat. KASANE TETO)"
+  },
+  "1Diam64trGkmowhAKYquIt": {
+    "artist": "CHANO, 40mP",
+    "deezer_artist": "Chano",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 668977702,
+    "deezer_title": "Love Trial",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Love Trial"
+  },
+  "1DwscornXpj8fmOmYVlqZt": {
+    "artist": "PinkPantheress, Zara Larsson",
+    "deezer_artist": "PinkPantheress",
+    "deezer_id": 3588926901,
+    "deezer_title": "Stateside + Zara Larsson",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Stateside + Zara Larsson"
+  },
+  "1Etrgu6PxubSS4itPT3DAF": {
+    "artist": "Luke Pickman, Moisés Nieto",
+    "deezer_artist": "Luke Pickman",
+    "deezer_id": 2525993291,
+    "deezer_title": "My Castle Town (From \"Deltarune\")",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "My Castle Town (From \"Deltarune\")"
+  },
+  "1FhWuo97KqSWbe4UYpKAei": {
+    "artist": "Evan Call",
+    "deezer_artist": "Evan Call",
+    "deezer_id": 2736301081,
+    "deezer_title": "Journey of a Lifetime ~ Frieren Main Theme",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Journey of a Lifetime ~ Frieren Main Theme"
+  },
+  "1Hv1VTm8zeOeybub15mA2R": {
+    "artist": "Sade",
+    "deezer_artist": "Sade",
+    "deezer_id": 10686127,
+    "deezer_title": "Smooth Operator (2011 Remastered)",
+    "genres": [
+      "R&B"
+    ],
+    "match": "loose",
+    "title": "Smooth Operator - Single Version"
+  },
+  "1KCwLDZtJRGZGIvmbomxiX": {
+    "artist": "Khantrast",
+    "deezer_artist": "Khantrast",
+    "deezer_id": 4059447641,
+    "deezer_title": "Where is the Bread",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Where is the Bread"
+  },
+  "1MX0g22bQkr9HDVe37fLnN": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1576170112,
+    "deezer_title": "134340",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "134340"
+  },
+  "1O9D7P7Z1wMJXW19zTXrXi": {
+    "artist": "Weezer, Best Coast",
+    "deezer_artist": "Weezer",
+    "deezer_id": 86040457,
+    "deezer_title": "Go Away",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Go Away"
+  },
+  "1PIuPTrnxf8GRR2M48hYaA": {
+    "artist": "Appleby",
+    "deezer_artist": "Appleby",
+    "deezer_id": 3384246591,
+    "deezer_title": "Without You",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "Without You"
+  },
+  "1R1ihosU2CSEaSw8e5ZF6E": {
+    "artist": "MARINA",
+    "deezer_artist": "MARINA",
+    "deezer_id": 1396982222,
+    "deezer_title": "Ancient Dreams in a Modern Land",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Ancient Dreams in a Modern Land"
+  },
+  "1Rirmp1EfrUgWb4M4Urb07": {
+    "artist": "Yitai Wang, 刘至佳",
+    "deezer_artist": "Yitai Wang",
+    "deezer_id": 3231962031,
+    "deezer_title": "危险派对 (with Zhijia Liu)",
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "危险派对"
+  },
+  "1WFAYGaDDzPDIPRGNfCG5L": {
+    "artist": "柊マグネタイト",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Perfection"
+  },
+  "1WmBVbFmLt0w6zPP37TeCG": {
+    "artist": "PinkPantheress",
+    "deezer_artist": "PinkPantheress",
+    "deezer_id": 3344984901,
+    "deezer_title": "Illegal",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Illegal"
+  },
+  "1XZE0InCx3SdCnLpVsPpZl": {
+    "artist": "LBI利比",
+    "deezer_genres": [],
+    "genres": [
+      "C-Pop"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Jumping Machine (跳楼机)"
+  },
+  "1XpVhaI4HzWrhRWIpdfyJB": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_id": 3907717321,
+    "deezer_title": "Please",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Please"
+  },
+  "1XrPkH2rQYgVMJeIMdUbRU": {
+    "artist": "Apink",
+    "deezer_artist": "Apink",
+    "deezer_genres": [
+      "Asian Music",
+      "Electro"
+    ],
+    "deezer_id": 2224232087,
+    "deezer_title": "D N D",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "D N D"
+  },
+  "1YXuCccqCx4AM1PVekISj8": {
+    "artist": "マサラダ",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Liar Dancer"
+  },
+  "1cpOM1XY2oU7wKYMifrH3Y": {
+    "artist": "amala",
+    "deezer_artist": "Amala",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3896410911,
+    "deezer_title": "Dadadadadaru",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Dadadadadaru"
+  },
+  "1dHVuQPNmn5rhRgOdD0WlF": {
+    "artist": "SAWTOWNE",
+    "deezer_artist": "SAWTOWNE",
+    "deezer_id": 3192749471,
+    "deezer_title": "Confessions of a Rotten Girl",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Confessions of a Rotten Girl"
+  },
+  "1dsB6klI4iqwcDcWzaI8zI": {
+    "artist": "ATARASHII GAKKO!",
+    "deezer_artist": "ATARASHII GAKKO!",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2215520897,
+    "deezer_title": "SEISHUN WO KIRISAKU HADO",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "SEISHUN WO KIRISAKU HADO"
+  },
+  "1fqfev7K0mfX7e1W64pDvA": {
+    "artist": "Kairikibear",
+    "deezer_artist": "Kairiki Bear",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1819714257,
+    "deezer_title": "BUG",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "BUG"
+  },
+  "1g9GiiPPaL7KcDHlDzu7lT": {
+    "artist": "Geese",
+    "deezer_artist": "Geese",
+    "deezer_id": 3399059271,
+    "deezer_title": "Au Pays du Cocaine",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Au Pays du Cocaine"
+  },
+  "1gFVXBVuYlDUIEdwOrN5T8": {
+    "artist": "amala",
+    "deezer_artist": "Amala",
+    "deezer_id": 3274396151,
+    "deezer_title": "DaiDaiDaiDaiDaikirai (Self Cover)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "artist",
+    "title": "ダイダイダイダイダイキライ"
+  },
+  "1ggsR5kCepKTW4F64bCFdV": {
+    "artist": "Porter Robinson",
+    "deezer_artist": "Porter Robinson",
+    "deezer_id": 3484513191,
+    "deezer_title": "Cheerleader",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Cheerleader"
+  },
+  "1ghlpxVfPbFH2jenrv9vVw": {
+    "artist": "John Williams, London Symphony Orchestra",
+    "deezer_artist": "John Williams",
+    "deezer_id": 493895402,
+    "deezer_title": "Duel of the Fates",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Duel of the Fates"
+  },
+  "1iKVDnBTqmZErf96ldGrZe": {
+    "artist": "Fleetwood Mac",
+    "deezer_artist": "Fleetwood Mac",
+    "deezer_id": 664454,
+    "deezer_title": "Tusk",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Tusk"
+  },
+  "1iywVk6Xx1XmJwd0rExYI3": {
+    "artist": "DECO*27, Hatsune Miku",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "モニタリング (feat. 初音ミク)"
+  },
+  "1jDJFeK9x3OZboIAHsY9k2": {
+    "artist": "Elton John",
+    "deezer_artist": "Elton John",
+    "deezer_id": 1171163,
+    "deezer_title": "I'm Still Standing",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "I'm Still Standing"
+  },
+  "1kSH1ayRa78zLw5u5ML6Gd": {
+    "artist": "Masayoshi Takanaka",
+    "deezer_artist": "Masayoshi Takanaka",
+    "deezer_id": 4296160472,
+    "deezer_title": "The Sunset Valley (Live At Budokan, Tokyo, 1981)",
+    "genres": [
+      "Jazz"
+    ],
+    "match": "loose",
+    "title": "THE SUNSET VALLEY"
+  },
+  "1oFqKeepmT5S8BCGqJl7Ar": {
+    "artist": "AiNA THE END",
+    "deezer_artist": "AiNA THE END",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3402450951,
+    "deezer_title": "革命道中 - On The Way",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "革命道中 - On The Way"
+  },
+  "1p4EbJLS0jdWX3tOHdru8S": {
+    "artist": "柊マグネタイト",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Tetoris"
+  },
+  "1qyw5wSUkEvH8DtaCdx7Lg": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3529873561,
+    "deezer_title": "Go Go Juice",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Go Go Juice"
+  },
+  "1rDgAHDX95RmylxjgVW9tN": {
+    "artist": "Ado",
+    "deezer_artist": "Ado",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2431779715,
+    "deezer_title": "Show",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Show"
+  },
+  "1ruS87sSivPOgZKjPNamov": {
+    "artist": "IFA Wartburg",
+    "deezer_artist": "Ifa Wartburg",
+    "deezer_id": 3231693571,
+    "deezer_title": "FDJ (Freie Deutsche Jugend)",
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "FDJ (Freie Deutsche Jugend)"
+  },
+  "1sKsYTGy8XfHjCYqcudqG5": {
+    "artist": "RM",
+    "deezer_artist": "RM",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2040344347,
+    "deezer_title": "seoul (prod. HONNE)",
+    "genres": [
+      "K-Hip Hop/R&B",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "seoul (prod. HONNE)"
+  },
+  "1tzZsVa66AXx2b9eTNrlQ8": {
+    "artist": "MILGRAM ムウ (CV: 香里有佐)",
+    "deezer_genres": [],
+    "genres": [
+      "J-Pop",
+      "Anime"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "乙女解剖 - ムウ Cover"
+  },
+  "1wQBI2DEYltF2XlKs07D7G": {
+    "artist": "Men I Trust",
+    "deezer_artist": "Men I Trust",
+    "deezer_id": 3266096681,
+    "deezer_title": "Girl (2025)",
+    "genres": [
+      "Folk"
+    ],
+    "match": "exact",
+    "title": "Girl"
+  },
+  "1xMHC2XPuDyBWU1ULY7eMA": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 712059002,
+    "deezer_title": "Pushing 20",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Pushing 20"
+  },
+  "1xOqGUkyxGQRdCvGpvWKmL": {
+    "artist": "KATSEYE",
+    "deezer_artist": "KATSEYE",
+    "deezer_id": 3412611901,
+    "deezer_title": "Gabriela",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Gabriela"
+  },
+  "1yOL7ZiXGx5ULeLoktAUAg": {
+    "artist": "MARINA",
+    "deezer_artist": "MARINA",
+    "deezer_id": 40429691,
+    "deezer_title": "Bubblegum Bitch",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Bubblegum Bitch"
+  },
+  "1zFbBrZmJr1Z49HYe84dBg": {
+    "artist": "Her's",
+    "deezer_artist": "Her's",
+    "deezer_id": 503029332,
+    "deezer_title": "Harvey",
+    "genres": [
+      "Alternative",
+      "Indie Rock"
+    ],
+    "match": "loose",
+    "title": "Harvey"
+  },
+  "1zhvxTuSha22nsUT5Nw8gE": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3228090941,
+    "deezer_title": "15 Minutes",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "15 Minutes"
+  },
+  "21B4gaTWnTkuSh77iWEXdS": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 2954912601,
+    "deezer_title": "Juno",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Juno"
+  },
+  "21kuRph6OeokESFp6h5T4h": {
+    "artist": "2nd South Carolina String Band",
+    "deezer_artist": "2nd South Carolina String Band",
+    "deezer_id": 82261810,
+    "deezer_title": "The Yellow Rose of Texas",
+    "genres": [
+      "Folk"
+    ],
+    "match": "loose",
+    "title": "The Yellow Rose of Texas"
+  },
+  "25jgQBxuUkGDdCG1WGKKN9": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3529873581,
+    "deezer_title": "House Tour",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "House Tour"
+  },
+  "26Lip4WX1oWceF9tb8m2qw": {
+    "artist": "ALI",
+    "deezer_artist": "ALI",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3129381751,
+    "deezer_title": "CASANOVA POSSE",
+    "genres": [
+      "J-Rock"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "CASANOVA POSSE"
+  },
+  "27Jko74ZSVY1kwt0vMY6Pu": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 2185094147,
+    "deezer_title": "opposite",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "opposite"
+  },
+  "28RR2AgLBnIcuIkNftpVPM": {
+    "artist": "ded reception",
+    "deezer_artist": "ded reception",
+    "deezer_id": 3533061251,
+    "deezer_title": "voicemail",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "voicemail"
+  },
+  "28TRiXOS7urvH9SZR8OJW6": {
+    "artist": "Masiwei",
+    "deezer_artist": "Masiwei",
+    "deezer_id": 2613159562,
+    "deezer_title": "Little Match Girl",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Little Match Girl"
+  },
+  "2DlHlPMa4M17kufBvI2lEN": {
+    "artist": "System Of A Down",
+    "deezer_artist": "System of A Down",
+    "deezer_id": 859699,
+    "deezer_title": "Chop Suey!",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Chop Suey!"
+  },
+  "2ECdj5npVsWss7GDzrgLrs": {
+    "artist": "Geoff Knorr",
+    "deezer_artist": "Geoff Knorr",
+    "deezer_id": 3378267461,
+    "deezer_title": "Zulu (The Medieval Era)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Zulu (The Medieval Era) [Shaka Mamba; Bayisa; Halala]"
+  },
+  "2EoOZnxNgtmZaD8uUmz2nD": {
+    "artist": "Soundgarden",
+    "deezer_artist": "Soundgarden",
+    "deezer_id": 78631539,
+    "deezer_title": "Black Hole Sun",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Black Hole Sun"
+  },
+  "2H2BukFoE6cPRmtJGXC3xZ": {
+    "artist": "2504, Lil Witchy, Pr0xy",
+    "deezer_artist": "2504",
+    "deezer_id": 2688847612,
+    "deezer_title": "bad girl",
+    "genres": [
+      "Dance",
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "bad girl"
+  },
+  "2HRqTpkrJO5ggZyyK6NPWz": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 2743578151,
+    "deezer_title": "Espresso",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Espresso"
+  },
+  "2Hh3ETdQKrmSI3QS0hme7g": {
+    "artist": "Metro Boomin, Future, Don Toliver",
+    "deezer_artist": "Metro Boomin",
+    "deezer_id": 2047662407,
+    "deezer_title": "Too Many Nights",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "Too Many Nights (feat. Don Toliver & with Future)"
+  },
+  "2IBaxu8arbOJUtv7fjhW0w": {
+    "artist": "aespa",
+    "deezer_artist": "aespa",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3863311491,
+    "deezer_title": "ATTITUDE",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "ATTITUDE"
+  },
+  "2JVjnU5KOo1awnAwgn1p00": {
+    "artist": "THREEE, Aizawa",
+    "deezer_artist": "THREEE",
+    "deezer_id": 2317996225,
+    "deezer_title": "アンビバレンス",
+    "genres": [
+      "Alternative",
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "アンビバレンス"
+  },
+  "2KslE17cAJNHTsI2MI0jb2": {
+    "artist": "Jung Kook",
+    "deezer_artist": "Jung Kook",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2523324931,
+    "deezer_title": "Standing Next to You",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Standing Next to You"
+  },
+  "2L6CJVu31xXdZFu6Q6j3Hb": {
+    "artist": "Men I Trust",
+    "deezer_artist": "Men I Trust",
+    "deezer_id": 3266096671,
+    "deezer_title": "Paul's Theme",
+    "genres": [
+      "Folk"
+    ],
+    "match": "exact",
+    "title": "Paul's Theme"
+  },
+  "2LwsunYgfRoqyIsNtgOCQx": {
+    "artist": "Arcane, Stromae, Pomme",
+    "deezer_artist": "Stromae",
+    "deezer_id": 3289333861,
+    "deezer_title": "Ma Meilleure Ennemie (from the series Arcane League of Legends)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Ma Meilleure Ennemie (from the series Arcane League of Legends)"
+  },
+  "2MbPhDgeXVipowltFneRH2": {
+    "artist": "MINNIE",
+    "deezer_artist": "MINNIE",
+    "deezer_genres": [
+      "Asian Music",
+      "Pop"
+    ],
+    "deezer_id": 3283452441,
+    "deezer_title": "HER",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "HER"
+  },
+  "2MoUuJhpSO4a0czxvsrSC6": {
+    "artist": "ILLIT",
+    "deezer_artist": "ILLIT",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3049682561,
+    "deezer_title": "Cherish (My Love)",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Cherish (My Love)"
+  },
+  "2N9miXnewVmUrgl6JSK1FI": {
+    "artist": "LE SSERAFIM, j-hope",
+    "deezer_artist": "LE SSERAFIM",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3614444782,
+    "deezer_title": "SPAGHETTI",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "SPAGHETTI"
+  },
+  "2O99aywAVBhaPrsiJ6zbSS": {
+    "artist": "Tame Impala",
+    "deezer_artist": "Tame Impala",
+    "deezer_id": 103052668,
+    "deezer_title": "'Cause I'm A Man",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "'Cause I'm A Man"
+  },
+  "2P4p0vLttYRbUc754WQJNW": {
+    "artist": "Jon Bellion",
+    "deezer_artist": "Jon Bellion",
+    "deezer_id": 3310476621,
+    "deezer_title": "ITALIA BREEZE",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "ITALIA BREEZE"
+  },
+  "2PdIo7ewQPuAsP99LVg9uy": {
+    "artist": "Sublime",
+    "deezer_artist": "Sublime",
+    "deezer_id": 127245041,
+    "deezer_title": "Wrong Way",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Wrong Way"
+  },
+  "2Q0LpnMDXazZk49AWEiHE2": {
+    "artist": "Fujii Kaze",
+    "deezer_artist": "Fujii Kaze",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1687095457,
+    "deezer_title": "Lonely Rhapsody",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Lonely Rhapsody"
+  },
+  "2Q0fRmDT1rIzDYvpwhLAXW": {
+    "artist": "Yugo Kanno",
+    "deezer_artist": "Yugo Kanno",
+    "deezer_genres": [],
+    "deezer_id": 4455004591,
+    "deezer_title": "Dance with STEEL BALL RUN",
+    "genres": [
+      "Anime",
+      "Films/Games"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Dance with STEEL BALL RUN"
+  },
+  "2QdVcmVPIxW826rRJDf58l": {
+    "artist": "Ruel",
+    "deezer_artist": "Ruel",
+    "deezer_id": 748418042,
+    "deezer_title": "Face To Face",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Face To Face"
+  },
+  "2SpEHTbUuebeLkgs9QB7Ue": {
+    "artist": "Dolly Parton",
+    "deezer_artist": "Dolly Parton",
+    "deezer_id": 114422238,
+    "deezer_title": "Jolene",
+    "genres": [
+      "Country"
+    ],
+    "match": "exact",
+    "title": "Jolene"
+  },
+  "2SqEopjZJjyAAp2nFkJi7i": {
+    "artist": "Vansire, FLOOR CRY",
+    "deezer_artist": "Vansire",
+    "deezer_id": 1751501377,
+    "deezer_title": "Nice to See You",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Nice to See You"
+  },
+  "2TMQypjOxgkYv7MJti8hxi": {
+    "artist": "MIMI, Kafu",
+    "deezer_artist": "Mimi",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 4085278101,
+    "deezer_title": "Music (feat. KAFU)",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Music (feat. KAFU)"
+  },
+  "2U69uNdOK8tC43zvuPbH7a": {
+    "artist": "Yáhno",
+    "deezer_genres": [],
+    "genres": [
+      "Dance",
+      "Electro"
+    ],
+    "guess": true,
+    "match": null,
+    "source": "manual",
+    "title": "Stereo Love"
+  },
+  "2UUwBDALzJuThY88Ro2lD2": {
+    "artist": "Kafu, ツミキ",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "フォニイ"
+  },
+  "2VvdnhGdRYqYCenXLh6rJ4": {
+    "artist": "AJR",
+    "deezer_artist": "AJR",
+    "deezer_id": 3880086611,
+    "deezer_title": "The Big Goodbye",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "The Big Goodbye"
+  },
+  "2ZqTbIID9vFPTXaGyzbb4q": {
+    "artist": "Megan Thee Stallion, RM",
+    "deezer_artist": "Megan Thee Stallion",
+    "deezer_id": 2981459191,
+    "deezer_title": "Neva Play (feat. RM of BTS)",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "Neva Play (feat. RM of BTS)"
+  },
+  "2azPVc8cP5Psckia3eJ7Tt": {
+    "artist": "Lorien Testard",
+    "deezer_artist": "Lorien Testard",
+    "deezer_id": 3315247011,
+    "deezer_title": "Monoco's Station - Grandis Refuge",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Monoco's Station - Grandis Refuge"
+  },
+  "2bAQsNqdo62T8akkIvWzGl": {
+    "artist": "Hearts2Hearts",
+    "deezer_artist": "Hearts2Hearts",
+    "deezer_genres": [
+      "Asian Music",
+      "Pop"
+    ],
+    "deezer_id": 3827375541,
+    "deezer_title": "RUDE!",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "RUDE!"
+  },
+  "2cUJ6wbyqH8hDZN8VWQ5oC": {
+    "artist": "攬佬SKAI ISYOURGOD",
+    "deezer_artist": "攬佬SKAI ISYOURGOD",
+    "deezer_id": 3439372321,
+    "deezer_title": "Bad Boy pt.6",
+    "genres": [
+      "Pop"
+    ],
+    "match": "artist",
+    "title": "因果(Karma Code)"
+  },
+  "2cpJAVteVpeXFCiOgjcx7m": {
+    "artist": "The Cardigans",
+    "deezer_artist": "The Cardigans",
+    "deezer_id": 623737262,
+    "deezer_title": "Iron Man",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Iron Man"
+  },
+  "2e2fIL2z1fEYdO4zbNMGIT": {
+    "artist": "MAAPS",
+    "deezer_artist": "MAAPS",
+    "deezer_id": 3731214592,
+    "deezer_title": "Spirit In The Sky",
+    "genres": [
+      "Dance"
+    ],
+    "match": "exact",
+    "title": "Spirit In The Sky"
+  },
+  "2f1WulnyiYYnseSQWI8Oi9": {
+    "artist": "KATSEYE",
+    "deezer_artist": "KATSEYE",
+    "deezer_id": 3423179041,
+    "deezer_title": "Gameboy",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Gameboy"
+  },
+  "2g8HN35AnVGIk7B8yMucww": {
+    "artist": "The Notorious B.I.G.",
+    "deezer_artist": "The Notorious B.I.G.",
+    "deezer_id": 3616650,
+    "deezer_title": "Big Poppa (2007 Remaster)",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Big Poppa - 2005 Remaster"
+  },
+  "2koNJzCiOpwQVKbhl8sx1u": {
+    "artist": "Gloryhammer",
+    "deezer_artist": "Gloryhammer",
+    "deezer_id": 4099474161,
+    "deezer_title": "Pax Galactica",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Pax Galactica"
+  },
+  "2mLnBJjlMOcDWQcuMYqkOR": {
+    "artist": "Busty and the Bass",
+    "deezer_artist": "Busty and The Bass",
+    "deezer_id": 3074736781,
+    "deezer_title": "Lucky (Song 7)",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Lucky (Song 7)"
+  },
+  "2oBOaqeWSenwf7M6bJyR1A": {
+    "artist": "David Ferguson",
+    "deezer_artist": "David Ferguson",
+    "deezer_id": 1217177162,
+    "deezer_title": "The Housebuilding Song",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "The Housebuilding Song"
+  },
+  "2rKkfc4VZ74FQDc1FF1Zo6": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_id": 3907717191,
+    "deezer_title": "Body to Body",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Body to Body"
+  },
+  "2rVIClKFmHuhAgSVhhazGD": {
+    "artist": "StarlightDaryl, Ironmouse, WUNDER RiKU",
+    "deezer_artist": "Ironmouse",
+    "deezer_id": 3766956422,
+    "deezer_title": "Music Box of Fate (Live Version)",
+    "genres": [
+      "Electro"
+    ],
+    "match": "loose",
+    "title": "Music Box of Fate"
+  },
+  "2slr0sS6ys15jMkb34go6e": {
+    "artist": "West High",
+    "deezer_artist": "West High",
+    "deezer_id": 2636021152,
+    "deezer_title": "All My Days",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "All My Days"
+  },
+  "2u54HNQamwFuOMLSuhSRom": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1560786142,
+    "deezer_title": "Blood Sweat & Tears",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Blood Sweat & Tears"
+  },
+  "2vC7UJ62Skqd0cQtDZ2cIc": {
+    "artist": "HEARTSTEEL, League of Legends, BAEKHYUN, Connor Price, Anderson .Paak, Nic D",
+    "deezer_artist": "HEARTSTEEL",
+    "deezer_genres": [],
+    "deezer_id": 4290379832,
+    "deezer_title": "Live My Life",
+    "genres": [
+      "Pop",
+      "Films/Games"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Live My Life"
+  },
+  "2yAjjqcHMy6qUI6NNzNoVD": {
+    "artist": "Bellini",
+    "deezer_artist": "Bellini",
+    "deezer_id": 1862942057,
+    "deezer_title": "Samba do Brasil",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Samba do Brasil"
+  },
+  "2yqi7I6TrxSed1eJEoE1Ds": {
+    "artist": "Steve Conte",
+    "deezer_artist": "Steve Conte",
+    "deezer_id": 1006888322,
+    "deezer_title": "Rain",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Rain"
+  },
+  "30IcQV3ZNs4dZ1RPVtbqPt": {
+    "artist": "takumi",
+    "deezer_artist": "TAKUMI",
+    "deezer_id": 4118185561,
+    "deezer_title": "i drink and drive",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "i drink and drive"
+  },
+  "30rCNGgIGKrI59uA8UOCh9": {
+    "artist": "The Rare Occasions",
+    "deezer_artist": "The Rare Occasions",
+    "deezer_id": 1370089282,
+    "deezer_title": "Origami",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "Origami"
+  },
+  "31CsSZ9KlQmEu0JvWSkM3j": {
+    "artist": "NAPA",
+    "deezer_artist": "NAPA",
+    "deezer_id": 3266585161,
+    "deezer_title": "Deslocado",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Deslocado"
+  },
+  "32FhTAAjKZaBein150o3Px": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 1817599597,
+    "deezer_title": "because i liked a boy",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "because i liked a boy"
+  },
+  "32ibFgdkwpQ1gLRtq0MZTy": {
+    "artist": "The Steeldrivers",
+    "deezer_artist": "The SteelDrivers",
+    "deezer_id": 3870917461,
+    "deezer_title": "Long Way Down",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Long Way Down"
+  },
+  "341863z079BT4EFPiSw9DP": {
+    "artist": "Regina Spektor",
+    "deezer_artist": "Regina Spektor",
+    "deezer_id": 72410393,
+    "deezer_title": "The Call",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "The Call"
+  },
+  "359HNzfOXhCMHB1pNKhyfH": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 579894452,
+    "deezer_title": "Paris",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Paris"
+  },
+  "36JmHWMB21YyrUMzTAF0xv": {
+    "artist": "niko rain, EJEAN",
+    "deezer_artist": "Niko Rain",
+    "deezer_id": 3636662612,
+    "deezer_title": "Stay A While",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Stay A While"
+  },
+  "37Tmv4NnfQeb0ZgUC4fOJj": {
+    "artist": "Dire Straits",
+    "deezer_artist": "Dire Straits",
+    "deezer_id": 2263033,
+    "deezer_title": "Sultans Of Swing",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Sultans Of Swing"
+  },
+  "37UCSVSqiPGdR1DijOFyYY": {
+    "artist": "Zara Larsson",
+    "deezer_artist": "Zara Larsson",
+    "deezer_id": 3401554271,
+    "deezer_title": "Midnight Sun",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Midnight Sun"
+  },
+  "38d47UiHhyu4wdbPYz0ZUB": {
+    "artist": "Semicenk",
+    "deezer_artist": "Semicenk",
+    "deezer_id": 2892514042,
+    "deezer_title": "Onlar Anlamaz Halden",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Onlar Anlamaz Halden"
+  },
+  "38pEX03GFZ0PfFDaOrpKOM": {
+    "artist": "ENHYPEN",
+    "deezer_artist": "ENHYPEN",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3396792391,
+    "deezer_title": "Bad Desire (With or Without You)",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Bad Desire (With or Without You)"
+  },
+  "39k1N4y20avJUDeLU04PGr": {
+    "artist": "MYUKKE.",
+    "deezer_artist": "MYUKKE.",
+    "deezer_id": 1484862902,
+    "deezer_title": "NO ONE YES MAN",
+    "genres": [
+      "Electro",
+      "Dance"
+    ],
+    "match": "loose",
+    "title": "NO ONE YES MAN"
+  },
+  "3BSPKTravgBDjmuG1rIXvw": {
+    "artist": "Coda",
+    "deezer_artist": "CODA",
+    "deezer_genres": [],
+    "deezer_id": 4381159811,
+    "deezer_title": "BLOODY STREAM",
+    "genres": [
+      "Anime",
+      "J-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "BLOODY STREAM"
+  },
+  "3BaKLTlA5X7ApOxDMSZtoY": {
+    "artist": "Zak Azoury",
+    "deezer_artist": "Zak Azoury",
+    "deezer_id": 4229656342,
+    "deezer_title": "Circe",
+    "genres": [
+      "Jazz"
+    ],
+    "match": "exact",
+    "title": "Circe"
+  },
+  "3BomnHfqKZCdPJC9bkGBjE": {
+    "artist": "Alan Walker, Sabrina Carpenter, Farruko",
+    "deezer_artist": "Farruko",
+    "deezer_id": 645583792,
+    "deezer_title": "On My Way",
+    "genres": [
+      "Electro",
+      "Dance"
+    ],
+    "match": "exact",
+    "title": "On My Way"
+  },
+  "3DqkgKaonDoP65IWQ3m7Pu": {
+    "artist": "Jon Bellion, Jon Batiste",
+    "deezer_artist": "Jon Bellion",
+    "deezer_id": 3310476651,
+    "deezer_title": "MODERN TIMES",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "MODERN TIMES (feat. Jon Batiste)"
+  },
+  "3EMfeKtNK4q4k3sVjwg5Yy": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3529873501,
+    "deezer_title": "My Man on Willpower",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "My Man on Willpower"
+  },
+  "3Hz3tTQwOdM6XkA0ALB2G9": {
+    "artist": "TWICE",
+    "deezer_artist": "TWICE",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1255928962,
+    "deezer_title": "Feel Special",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Feel Special"
+  },
+  "3IvTwPCCjfZczCN2k4qPiH": {
+    "artist": "Steely Dan",
+    "deezer_artist": "Steely Dan",
+    "deezer_id": 1987726157,
+    "deezer_title": "Dirty Work",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Dirty Work"
+  },
+  "3J8h8AUh100VIaFbSjCxB4": {
+    "artist": "Tokyo Manaka",
+    "deezer_artist": "Tokyo Manaka",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3512861541,
+    "deezer_title": "Doomer",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Doomer"
+  },
+  "3JWPApKcMzhQHkE0Waj9kK": {
+    "artist": "Yasuyuki Okamura, Kento Nakajima",
+    "deezer_artist": "Yasuyuki Okamura",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3910311121,
+    "deezer_title": "Sudden Spark",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "artist",
+    "source": "manual",
+    "title": "瞬発的に恋しよう"
+  },
+  "3KhwEuqLNjHfsKaBDo1yVh": {
+    "artist": "Shinsei Kamattechan",
+    "deezer_artist": "Shinsei kamattechan",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1236495642,
+    "deezer_title": "Boku no Sensou",
+    "genres": [
+      "J-Rock"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Boku no Sensou"
+  },
+  "3LppKZzfb7NLNmxe3rKRk9": {
+    "artist": "Vansire",
+    "deezer_artist": "Vansire",
+    "deezer_id": 2420595325,
+    "deezer_title": "Bushwick Cowboy",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "loose",
+    "title": "Bushwick Cowboy"
+  },
+  "3MebYJnEDK4XdnCj3VMLjL": {
+    "artist": "Gorillaz, Dennis Hopper, Ajay Prasanna, Anoushka Shankar, Amaan Ali Bangash, Ayaan Ali Bangash",
+    "deezer_artist": "Gorillaz",
+    "deezer_id": 3857373071,
+    "deezer_title": "The Mountain (feat. Dennis Hopper, Ajay Prasanna, Anoushka Shankar, Amaan Ali Bangash and Ayaan Ali Bangash)",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "The Mountain (feat. Dennis Hopper, Ajay Prasanna, Anoushka Shankar, Amaan Ali Bangash and Ayaan Ali Bangash)"
+  },
+  "3Mrd6U5HDnM8LuzCM3emJE": {
+    "artist": "Will Stetson",
+    "deezer_artist": "Will Stetson",
+    "deezer_id": 1765836837,
+    "deezer_title": "Lagtrain",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Lagtrain"
+  },
+  "3OltYYcLZUhvho5QoRbUNr": {
+    "artist": "Counting Crows",
+    "deezer_artist": "Counting Crows",
+    "deezer_id": 145425722,
+    "deezer_title": "Accidentally In Love (From \"Shrek 2\" Soundtrack)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Accidentally In Love - From \"Shrek 2\" Soundtrack"
+  },
+  "3QaPy1KgI7nu9FJEQUgn6h": {
+    "artist": "Billie Eilish",
+    "deezer_artist": "Billie Eilish",
+    "deezer_id": 2801558062,
+    "deezer_title": "WILDFLOWER",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "WILDFLOWER"
+  },
+  "3RmFPuTTAjSQ2pbEd2j9oA": {
+    "artist": "Tame Impala",
+    "deezer_artist": "Tame Impala",
+    "deezer_id": 3602329332,
+    "deezer_title": "Loser",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "Loser"
+  },
+  "3T2SbgqSUDjrFY5jDlmkxd": {
+    "artist": "Luke Chu",
+    "deezer_artist": "Luke Chu",
+    "deezer_id": 3080129781,
+    "deezer_title": "Ballad of the Goddess (Epic Orchestral Cover)",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Ballad of the Goddess - Epic Orchestral Cover"
+  },
+  "3TPvrMAd1hbPRXuHCRX0Pl": {
+    "artist": "Dynamicduo, DJ Premier",
+    "deezer_artist": "Dynamicduo",
+    "deezer_genres": [],
+    "deezer_id": 1762126307,
+    "deezer_title": "AEAO",
+    "genres": [
+      "K-Hip Hop/R&B"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "AEAO"
+  },
+  "3UZDl7g2r84o1b5marUjfK": {
+    "artist": "Walk off the Earth",
+    "deezer_artist": "Walk Off The Earth",
+    "deezer_id": 2064207527,
+    "deezer_title": "My Stupid Heart",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "My Stupid Heart"
+  },
+  "3VqHuw0wFlIHcIPWkhIbdQ": {
+    "artist": "Metallica",
+    "deezer_artist": "Metallica",
+    "deezer_id": 136408134,
+    "deezer_title": "Enter Sandman",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Enter Sandman (Remastered)"
+  },
+  "3VygfAvvgVaJUeaBUSzlZu": {
+    "artist": "AJR",
+    "deezer_artist": "AJR",
+    "deezer_id": 3788334442,
+    "deezer_title": "Karma",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Karma"
+  },
+  "3W9qs513ZgVEqK0EN9Okjt": {
+    "artist": "amala",
+    "deezer_artist": "Amala",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3691548592,
+    "deezer_title": "Baumkuchen_EndCredits",
+    "genres": [
+      "Vocaloid"
+    ],
+    "guess": true,
+    "match": "loose",
+    "source": "manual",
+    "title": "Baumkuchen_EndCredits"
+  },
+  "3WT5c0R7Lsa1ExydACaalw": {
+    "artist": "Daniel",
+    "deezer_artist": "Daniel",
+    "deezer_id": 4114068,
+    "deezer_title": "O menino da porteira",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "O menino da porteira"
+  },
+  "3XmwAZpIMNpTJy8faw3ajD": {
+    "artist": "Olivia Rodrigo, Chappell Roan",
+    "deezer_artist": "Olivia Rodrigo",
+    "deezer_id": 4348981142,
+    "deezer_title": "expectations",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "expectations (feat. Chappell Roan)"
+  },
+  "3YjVhsdXUG69TeUm0XzIFZ": {
+    "artist": "THOT SQUAD",
+    "deezer_artist": "THOT SQUAD",
+    "deezer_id": 2841167472,
+    "deezer_title": "HOES DEPRESSED",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "HOES DEPRESSED"
+  },
+  "3ZtATjifj77MvRJbJQYJIt": {
+    "artist": "NCT 127",
+    "deezer_artist": "NCT 127",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2983516391,
+    "deezer_title": "Kick It",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Kick It"
+  },
+  "3a9P1PqOV6gr4A9ywDZ7mg": {
+    "artist": "MARINA",
+    "deezer_artist": "MARINA",
+    "deezer_id": 3801669702,
+    "deezer_title": "CUNTISSIMO",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "CUNTISSIMO"
+  },
+  "3bmpXHVie1GTy37OkXJ7Vc": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_id": 3907717241,
+    "deezer_title": "2.0",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "2.0"
+  },
+  "3clPsjTbx4UOPMeQn7FZkV": {
+    "artist": "HALCALI",
+    "deezer_genres": [],
+    "genres": [
+      "J-Pop"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "おつかれSUMMER"
+  },
+  "3coRPMnFg2dJcPu5RMloa9": {
+    "artist": "aespa",
+    "deezer_artist": "aespa",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3030102541,
+    "deezer_title": "Whiplash",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Whiplash"
+  },
+  "3ey5XMx8NUmcjdKCfEP77A": {
+    "artist": "omi., Kasane Teto",
+    "deezer_artist": "omi.",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3557822151,
+    "deezer_title": "Guruguru",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Guruguru"
+  },
+  "3gPYoFtn70aTgl546XVSET": {
+    "artist": "Malcolm Todd",
+    "deezer_artist": "Malcolm Todd",
+    "deezer_id": 3122902751,
+    "deezer_title": "Chest Pain (I Love)",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Chest Pain (I Love)"
+  },
+  "3kTia7ayynt7DvMq1y77jC": {
+    "artist": "照井順政",
+    "deezer_genres": [],
+    "genres": [
+      "Films/Games",
+      "Anime"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "If I Am With You"
+  },
+  "3l8ACerUtJfRd0rxJJ4Gkx": {
+    "artist": "Bershy",
+    "deezer_artist": "Bershy",
+    "deezer_id": 1871331667,
+    "deezer_title": "Radio",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "loose",
+    "title": "Radio"
+  },
+  "3neOwym9kfYsM1QWaR77C1": {
+    "artist": "BigXthaPlug",
+    "deezer_artist": "BigXthaPlug",
+    "deezer_id": 2915837371,
+    "deezer_title": "The Largest",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "The Largest"
+  },
+  "3oUEzTAoOxqZHN4xiqTGqJ": {
+    "artist": "Yamê, COLORS",
+    "deezer_artist": "Yamê",
+    "deezer_id": 2289446395,
+    "deezer_title": "Bécane - A COLORS SHOW",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "Bécane - A COLORS SHOW"
+  },
+  "3pqzfSjmiP4bxux3q0ngrU": {
+    "artist": "junz",
+    "deezer_artist": "Junz",
+    "deezer_id": 4264378412,
+    "deezer_title": "90210",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "90210 - Sped Up"
+  },
+  "3qQMB8Hbsz8UO8y1XYxkl0": {
+    "artist": "Pajama Parties",
+    "deezer_artist": "Pajama Parties",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2644574512,
+    "deezer_title": "Pajama Parties no Uta",
+    "genres": [
+      "Anime"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Pajama Parties no Uta"
+  },
+  "3qWjq3rURGmsWEfIpAo6IP": {
+    "artist": "Horror Skunx",
+    "deezer_artist": "Horror Skunx",
+    "deezer_id": 4302697172,
+    "deezer_title": "Master of Humanity (Lord Verity)",
+    "genres": [
+      "Dance",
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Master of Humanity (Lord Verity)"
+  },
+  "3qy5ZInGkf6cDMfDQYFep9": {
+    "artist": "Lydia Ganada, Aleebi",
+    "deezer_artist": "Lydia Ganada",
+    "deezer_id": 2088423837,
+    "deezer_title": "Party Tonight",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Party Tonight"
+  },
+  "3rCJptQKkXrTx6qUXqz7dD": {
+    "artist": "TUYU",
+    "deezer_artist": "tuyu",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 900697282,
+    "deezer_title": "I'm getting on the bus to the other world, see ya!",
+    "genres": [
+      "J-Rock"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "I'm getting on the bus to the other world, see ya!"
+  },
+  "3rDewXZvbOQPWUR8TPi6VW": {
+    "artist": "Mariya Takeuchi",
+    "deezer_artist": "Mariya Takeuchi",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2561300272,
+    "deezer_title": "Have a Good Time Here",
+    "genres": [
+      "City Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Have a Good Time Here"
+  },
+  "3tMhXm8mJ3jXcAiEspHbwf": {
+    "artist": "Peachy!, Shiloh",
+    "deezer_artist": "Peachy!",
+    "deezer_id": 1593999651,
+    "deezer_title": "$orries",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "$orries"
+  },
+  "3yWuTOYDztXjZxdE2cIRUa": {
+    "artist": "Taylor Swift",
+    "deezer_artist": "Taylor Swift",
+    "deezer_id": 3579685451,
+    "deezer_title": "Opalite",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Opalite"
+  },
+  "406IpEtZPvbxApWTGM3twY": {
+    "artist": "LE SSERAFIM",
+    "deezer_artist": "LE SSERAFIM",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3256605631,
+    "deezer_title": "HOT",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "HOT"
+  },
+  "40FFG6wi7mFGRJ5YR5ZoFJ": {
+    "artist": "ATARASHII GAKKO!",
+    "deezer_artist": "ATARASHII GAKKO!",
+    "deezer_id": 2786334452,
+    "deezer_title": "Omakase",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Omakase"
+  },
+  "40zzUJcQnRYCBwVvQtFwPm": {
+    "artist": "DJ Kartier",
+    "deezer_artist": "DJ Kartier",
+    "deezer_id": 4130758101,
+    "deezer_title": "7 Weeks 3 Days (Backrooms Version)",
+    "genres": [
+      "Electro"
+    ],
+    "match": "exact",
+    "title": "7 Weeks 3 Days - Backrooms Version"
+  },
+  "41m4q87w8QCy87YyP3XZcw": {
+    "artist": "Celeste Strawberry Jam, Original Kyle",
+    "deezer_artist": "Celeste Strawberry Jam",
+    "deezer_id": 2184879527,
+    "deezer_title": "Limitless",
+    "genres": [
+      "Electro",
+      "Dance"
+    ],
+    "match": "loose",
+    "title": "Limitless"
+  },
+  "42UBPzRMh5yyz0EDPr6fr1": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3400077541,
+    "deezer_title": "Manchild",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Manchild"
+  },
+  "442lxJfyUbsOWAYFBxNDdL": {
+    "artist": "Joey Valence & Brae",
+    "deezer_artist": "Joey Valence & Brae",
+    "deezer_id": 2795153022,
+    "deezer_title": "OK",
+    "genres": [
+      "Alternative",
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "OK"
+  },
+  "484FfAR6a32EjIF8U5PVa1": {
+    "artist": "Kesha",
+    "deezer_genres": [],
+    "genres": [
+      "Pop"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "c u next tuesday"
+  },
+  "49oOgXKqm6xTavBtekzVHg": {
+    "artist": "IVE",
+    "deezer_artist": "IVE",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3178649911,
+    "deezer_title": "ATTITUDE",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "ATTITUDE"
+  },
+  "4CRqeGDZZ9IgvrfkAnbv57": {
+    "artist": "Fujii Kaze",
+    "deezer_artist": "Fujii Kaze",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 961800592,
+    "deezer_title": "Shinunoga E-Wa",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "artist",
+    "source": "manual",
+    "title": "花"
+  },
+  "4Dku5HwdwweHyc9LrOL4AB": {
+    "artist": "Sohodolls",
+    "deezer_artist": "Sohodolls",
+    "deezer_id": 1238858552,
+    "deezer_title": "Bang Bang Bang Bang - Remastered 2021",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "Bang Bang Bang Bang - Remastered 2021"
+  },
+  "4F2NudCv50tC2Bqc3dgn9v": {
+    "artist": "NEEDY GIRL OVERDOSE, KOTOKO, Aiobahn +81",
+    "deezer_artist": "NEEDY GIRL OVERDOSE",
+    "deezer_genres": [],
+    "deezer_id": 2198114157,
+    "deezer_title": "INTERNET YAMERO",
+    "genres": [
+      "J-Pop",
+      "Films/Games"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "INTERNET YAMERO"
+  },
+  "4IPvXFtzlB6zI7nku0EviA": {
+    "artist": "Komuchiwa",
+    "deezer_genres": [],
+    "genres": [
+      "Jazz",
+      "Electro"
+    ],
+    "guess": true,
+    "match": null,
+    "source": "manual",
+    "title": "Ducky Ducky (Flying Beagle)"
+  },
+  "4IRHwIZHzlHT1FQpRa5RdE": {
+    "artist": "Elton John",
+    "deezer_artist": "Elton John",
+    "deezer_id": 75859736,
+    "deezer_title": "Goodbye Yellow Brick Road (Remastered 2014)",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Goodbye Yellow Brick Road - Remastered 2014"
+  },
+  "4IhQDdS75FROk5hse6zaap": {
+    "artist": "Jon Bellion",
+    "deezer_artist": "Jon Bellion",
+    "deezer_id": 3310476671,
+    "deezer_title": "RICH AND BROKE",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "RICH AND BROKE"
+  },
+  "4KEFikeGXfKONoDu7c8Aps": {
+    "artist": "Ridiculon",
+    "deezer_artist": "Ridiculon",
+    "deezer_id": 3837585191,
+    "deezer_title": "Them Kitty Bones",
+    "genres": [
+      "Jazz"
+    ],
+    "match": "loose",
+    "title": "Them Kitty Bones"
+  },
+  "4L43LBtfaYIFH1ECv3Xxyz": {
+    "artist": "SAY MY NAME",
+    "deezer_artist": "Say My Name",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3451304931,
+    "deezer_title": "iLy",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "iLy"
+  },
+  "4S0zagxseJHOL5ZVnTQA6X": {
+    "artist": "Polyphia",
+    "deezer_artist": "Polyphia",
+    "deezer_id": 3782913332,
+    "deezer_title": "Playing God",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Playing God"
+  },
+  "4SRShYMtFIGgnOU7iBicMH": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3529873531,
+    "deezer_title": "Nobody’s Son",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Nobody’s Son"
+  },
+  "4UIIN6YR7Def3ZYXbhJqFT": {
+    "artist": "MARINA",
+    "deezer_artist": "MARINA",
+    "deezer_id": 3837077731,
+    "deezer_title": "PRINCESS OF POWER",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "PRINCESS OF POWER"
+  },
+  "4UTiiQu1gVGzVNYb92dytk": {
+    "artist": "iwamizu",
+    "deezer_artist": "iwamizu",
+    "deezer_genres": [],
+    "deezer_id": 460133542,
+    "deezer_title": "Rinki",
+    "genres": [
+      "Rap/Hip Hop",
+      "Jazz"
+    ],
+    "guess": true,
+    "match": "loose",
+    "source": "manual",
+    "title": "Rinki"
+  },
+  "4WhHNXBgRglnkjy7TMzgdh": {
+    "artist": "Fujii Kaze",
+    "deezer_artist": "Fujii Kaze",
+    "deezer_id": 3401952801,
+    "deezer_title": "Hachikō",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Hachikō"
+  },
+  "4Wos0h9ECU2Z3oJMTQxpbc": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 2185094037,
+    "deezer_title": "Read your Mind",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Read your Mind"
+  },
+  "4XNG0IKhfdPGfQqDvw8f9g": {
+    "artist": "SpongeBob SquarePants",
+    "deezer_artist": "SpongeBob SquarePants",
+    "deezer_id": 2958446,
+    "deezer_title": "Gary's Song",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Gary's Song"
+  },
+  "4ZC9E410eX5fMNWI5ITnHd": {
+    "artist": "Antti Paalanen",
+    "deezer_artist": "Antti Paalanen",
+    "deezer_id": 3764715262,
+    "deezer_title": "Takatukka",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Takatukka"
+  },
+  "4ZdMkT4s6qfoH30vw74wVI": {
+    "artist": "MIMI, Kasane Teto",
+    "deezer_artist": "Mimi",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3142474631,
+    "deezer_title": "Science (feat. KASANE TETO)",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Science (feat. KASANE TETO)"
+  },
+  "4gtabCEaBsRFXxfwzKm9Pv": {
+    "artist": "OFFICIAL HIGE DANDISM",
+    "deezer_artist": "OFFICIAL HIGE DANDISM",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1073671352,
+    "deezer_title": "Pretender",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Pretender"
+  },
+  "4gxEY3Mh5FZZDAJAKPNrCS": {
+    "artist": "LE SSERAFIM",
+    "deezer_artist": "LE SSERAFIM",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2967699621,
+    "deezer_title": "CRAZY",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "CRAZY"
+  },
+  "4iG2gAwKXsOcijVaVXzRPW": {
+    "artist": "MGMT",
+    "deezer_artist": "MGMT",
+    "deezer_id": 536481,
+    "deezer_title": "Time to Pretend",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Time to Pretend"
+  },
+  "4irSoWVMefjnL4ZjmmM25t": {
+    "artist": "Mark Lee",
+    "deezer_artist": "Mark Lee",
+    "deezer_genres": [
+      "Asian Music",
+      "Pop"
+    ],
+    "deezer_id": 3293592991,
+    "deezer_title": "1999",
+    "genres": [
+      "K-Hip Hop/R&B"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "1999"
+  },
+  "4k6Uh1HXdhtusDW5y8Gbvy": {
+    "artist": "Steve Lacy",
+    "deezer_artist": "Steve Lacy",
+    "deezer_id": 1817216187,
+    "deezer_title": "Bad Habit",
+    "genres": [
+      "R&B"
+    ],
+    "match": "exact",
+    "title": "Bad Habit"
+  },
+  "4kfXaAAZlfBrimPJYHlCEM": {
+    "artist": "Laufey",
+    "deezer_artist": "Laufey",
+    "deezer_id": 3513670661,
+    "deezer_title": "Silver Lining",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Silver Lining"
+  },
+  "4ldcW13DFub8JvIGhrBuMM": {
+    "artist": "WonderBag",
+    "deezer_artist": "WonderBag",
+    "deezer_id": 4148712372,
+    "deezer_title": "Candy Eyes",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Candy Eyes"
+  },
+  "4mddvcikxuufx1v5CAn6QR": {
+    "artist": "Harikiri, Jay Park, Masiwei",
+    "deezer_artist": "Harikiri",
+    "deezer_id": 4314667242,
+    "deezer_title": "Promise",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Promise"
+  },
+  "4mxj6SQ7BxfQ90CBTbxcwH": {
+    "artist": "Cynthia Erivo, Michelle Yeoh",
+    "deezer_artist": "Cynthia Erivo",
+    "deezer_id": 3100315981,
+    "deezer_title": "The Wizard And I",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "The Wizard And I"
+  },
+  "4nFNJmjfgBF7jwv2oBC45b": {
+    "artist": "Dire Straits",
+    "deezer_artist": "Dire Straits",
+    "deezer_id": 4679126,
+    "deezer_title": "Money For Nothing (Edit)",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Money For Nothing - Remastered 1996"
+  },
+  "4nWJ7msY5lWNK74UKbAVw5": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1560787032,
+    "deezer_title": "Moving On",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Moving On"
+  },
+  "4o08LnlwcxDHqPvTyTnPFq": {
+    "artist": "日向千夏（CV:岡咲美保）",
+    "deezer_genres": [],
+    "genres": [
+      "Films/Games",
+      "Anime"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "まっすぐ→→→ストリーム!"
+  },
+  "4ozauKL8K3lYcYOyBOnnJR": {
+    "artist": "Metallica",
+    "deezer_artist": "Metallica",
+    "deezer_id": 3344880411,
+    "deezer_title": "King Nothing (Remastered)",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "King Nothing (Remastered)"
+  },
+  "4pRfzrPuKvtqYGwOJ5F6ZZ": {
+    "artist": "MARINA",
+    "deezer_artist": "MARINA",
+    "deezer_id": 1503519112,
+    "deezer_title": "The Family Jewels",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "The Family Jewels"
+  },
+  "4pjFNyjGaoKgLTnndISP6V": {
+    "artist": "Lotus Juice, Azumi Takahashi, ATLUS Sound Team, ATLUS GAME MUSIC",
+    "deezer_artist": "Lotus Juice",
+    "deezer_id": 2669657682,
+    "deezer_title": "Color Your Night",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Color Your Night"
+  },
+  "4r9hiElqKWMPT4Z3vN2exq": {
+    "artist": "Ryan Gosling, Emma Stone",
+    "deezer_artist": "Ryan Gosling",
+    "deezer_id": 137727917,
+    "deezer_title": "A Lovely Night",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "A Lovely Night"
+  },
+  "4sOX1nhpKwFWPvoMMExi3q": {
+    "artist": "MARINA",
+    "deezer_artist": "MARINA",
+    "deezer_id": 1730588907,
+    "deezer_title": "Primadonna",
+    "genres": [
+      "Alternative",
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Primadonna"
+  },
+  "4sutLmjkVKRN6pOAMo2joC": {
+    "artist": "DNA, Suzanne Vega, Neal Slateford, Nick Batt",
+    "deezer_artist": "Suzanne Vega",
+    "deezer_id": 1240062762,
+    "deezer_title": "Tom's Diner",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Tom's Diner - 7\" Version"
+  },
+  "4tVVmShMF2PYdLqcejrsy2": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3531863581,
+    "deezer_title": "Goodbye",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Goodbye"
+  },
+  "4vyQ2NdodXhtMGsaaMBqSt": {
+    "artist": "KATSEYE",
+    "deezer_artist": "KATSEYE",
+    "deezer_id": 3423179061,
+    "deezer_title": "M.I.A",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "M.I.A"
+  },
+  "4w3R0GZ2rScJMKlgPJzHRq": {
+    "artist": "Rammstein",
+    "deezer_artist": "Rammstein",
+    "deezer_id": 14381638,
+    "deezer_title": "Sonne",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Sonne"
+  },
+  "4xVgscANktybpWOhB5yfRg": {
+    "artist": "indigo la End, pH-1",
+    "deezer_artist": "indigo la End",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1029342012,
+    "deezer_title": "Misekake No Love Song (Instrumental)",
+    "genres": [
+      "J-Rock"
+    ],
+    "match": "artist",
+    "source": "manual",
+    "title": "ラブ (feat. pH-1)"
+  },
+  "4xiuarCywWiw9qESd8Y7ng": {
+    "artist": "Dreamcatcher",
+    "deezer_artist": "Dreamcatcher",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3948194961,
+    "deezer_title": "BONVOYAGE",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "BONVOYAGE (Farewell Ver.)"
+  },
+  "50etWMkUI5UBZijCgMpFTP": {
+    "artist": "Toby Fox, insaneintherainmusic",
+    "deezer_artist": "Toby Fox",
+    "deezer_id": 4111086031,
+    "deezer_title": "Garden of Hopes and Dreams",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Garden of Hopes and Dreams"
+  },
+  "53SSnDsAYRJX0dVtnyJbwX": {
+    "artist": "GFRIEND",
+    "deezer_artist": "Gfriend",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2864195992,
+    "deezer_title": "FINGERTIP",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "FINGERTIP"
+  },
+  "54bm2e3tk8cliUz3VSdCPZ": {
+    "artist": "Metallica",
+    "deezer_artist": "Metallica",
+    "deezer_id": 425695572,
+    "deezer_title": "Master Of Puppets (Remastered)",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Master of Puppets (Remastered)"
+  },
+  "58AZXyKRlsMBMcrRjpJpVG": {
+    "artist": "KATSEYE",
+    "deezer_artist": "KATSEYE",
+    "deezer_id": 2857610322,
+    "deezer_title": "Debut",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Debut"
+  },
+  "5BKKy9fIJL5uM9fz1SnqyP": {
+    "artist": "Michael Jackson",
+    "deezer_artist": "Michael Jackson",
+    "deezer_id": 78213531,
+    "deezer_title": "Chicago",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Chicago"
+  },
+  "5BqwC9kOBbqYkzdOKeXFFk": {
+    "artist": "JANNABI",
+    "deezer_artist": "Jannabi",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3640992192,
+    "deezer_title": "for lovers who hesitate",
+    "genres": [
+      "K-Indie",
+      "Rock"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "for lovers who hesitate"
+  },
+  "5CZMYGXypciCWqiDKG5vgx": {
+    "artist": "HONNE",
+    "deezer_artist": "HONNE",
+    "deezer_id": 128143153,
+    "deezer_title": "Baby You're Bad",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Baby You're Bad"
+  },
+  "5Cv2xkl4C42AhIJS1G6PVD": {
+    "artist": "Carly Rae Jepsen",
+    "deezer_artist": "Carly Rae Jepsen",
+    "deezer_id": 1048806542,
+    "deezer_title": "I Really Like You",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "I Really Like You"
+  },
+  "5E47kQeJgQkSZJuKSRbqOg": {
+    "artist": "Miki Matsubara",
+    "deezer_artist": "Miki Matsubara",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3697978642,
+    "deezer_title": "Wash",
+    "genres": [
+      "City Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Wash"
+  },
+  "5ELOH7ea3ZkSeWTMIpWGDv": {
+    "artist": "Miracle Musical",
+    "deezer_artist": "Miracle Musical",
+    "deezer_id": 1485942472,
+    "deezer_title": "Variations on a Cloud",
+    "genres": [
+      "Electro",
+      "Dance"
+    ],
+    "match": "loose",
+    "title": "Variations on a Cloud"
+  },
+  "5FMXrphygZ4z3gVDHGWxgl": {
+    "artist": "Barry Manilow",
+    "deezer_artist": "Barry Manilow",
+    "deezer_id": 565312,
+    "deezer_title": "Copacabana (At the Copa) (Short Version)",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "Copacabana (At the Copa) - Short Version"
+  },
+  "5FVbvttjEvQ8r2BgUcJgNg": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1560787542,
+    "deezer_title": "Life Goes On",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Life Goes On"
+  },
+  "5FZvMmbaS3oTQqz3eIfhmY": {
+    "artist": "Waitress",
+    "deezer_artist": "Waitress",
+    "deezer_id": 3971808671,
+    "deezer_title": "Here Come The Cats",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "Here Come The Cats"
+  },
+  "5Fhr3wqeieN5WDkAsqL1JJ": {
+    "artist": "j-hope",
+    "deezer_artist": "j-hope",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3284803801,
+    "deezer_title": "MONA LISA",
+    "genres": [
+      "K-Hip Hop/R&B"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "MONA LISA"
+  },
+  "5GGDsIPVGBfN8Ewr7iYF9r": {
+    "artist": "Jagex Audio Team",
+    "deezer_artist": "Jagex Audio Team",
+    "deezer_id": 2766329561,
+    "deezer_title": "Sea Shanty 2",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Sea Shanty 2"
+  },
+  "5H1sKFMzDeMtXwND3V6hRY": {
+    "artist": "BLACKPINK",
+    "deezer_artist": "BLACKPINK",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3454677991,
+    "deezer_title": "JUMP",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "JUMP"
+  },
+  "5INY1sXYVmFCN5I6cbwdmk": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 3732037212,
+    "deezer_title": "Such A Funny Way",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Such A Funny Way"
+  },
+  "5Ij2rHvymdJwxs5B8Bi21I": {
+    "artist": "Zak Azoury",
+    "deezer_artist": "Zak Azoury",
+    "deezer_id": 3860800661,
+    "deezer_title": "Medusa",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Medusa"
+  },
+  "5JHpCGKa3JijQfAanibuAr": {
+    "artist": "Rol3ert",
+    "deezer_artist": "Rol3ert",
+    "deezer_id": 3946762081,
+    "deezer_title": "Boy",
+    "genres": [
+      "Alternative",
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Boy"
+  },
+  "5KLsSgr22nl5upspMcZHqA": {
+    "artist": "Soffizlly",
+    "deezer_artist": "Soffizlly",
+    "deezer_id": 4217122012,
+    "deezer_title": "Lunchtime",
+    "genres": [
+      "Electro"
+    ],
+    "match": "loose",
+    "title": "Lunchtime"
+  },
+  "5LkmpgQYtwHtuvASgnLBe1": {
+    "artist": "Mrs. GREEN APPLE",
+    "deezer_artist": "Mrs. GREEN APPLE",
+    "deezer_id": 3690974722,
+    "deezer_title": "Dance Hall (Instrumental)",
+    "genres": [
+      "Rock"
+    ],
+    "match": "artist",
+    "title": "ダンスホール"
+  },
+  "5MOIAV008posdOGmxiJBsi": {
+    "artist": "LE SSERAFIM",
+    "deezer_artist": "LE SSERAFIM",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 4274980322,
+    "deezer_title": "Made My Night",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Made My Night"
+  },
+  "5N0lmKQfQpXNQNjUGlPKIT": {
+    "artist": "Poor Man's Poison",
+    "deezer_artist": "Poor Man's Poison",
+    "deezer_id": 2213097017,
+    "deezer_title": "Hell's Comin' with Me",
+    "genres": [
+      "Country"
+    ],
+    "match": "exact",
+    "title": "Hell's Comin' with Me"
+  },
+  "5NvOZCjZaGGGL597exlQWv": {
+    "artist": "Ricky Montgomery",
+    "deezer_artist": "Ricky Montgomery",
+    "deezer_id": 1174664082,
+    "deezer_title": "Line Without a Hook",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Line Without a Hook"
+  },
+  "5QMrH5nszZZR3nefIj6Mar": {
+    "artist": "Cynthia Erivo, Ariana Grande",
+    "deezer_artist": "Cynthia Erivo",
+    "deezer_id": 3100316061,
+    "deezer_title": "Defying Gravity",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Defying Gravity"
+  },
+  "5RABLbc0whf2pVD7ISl3Yt": {
+    "artist": "Hideki Naganuma",
+    "deezer_artist": "Hideki Naganuma",
+    "deezer_genres": [],
+    "deezer_id": 578227632,
+    "deezer_title": "AIN'T NOTHIN' LIKE A FUNKY BEAT",
+    "genres": [
+      "Films/Games",
+      "Electro"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "AIN'T NOTHIN' LIKE A FUNKY BEAT"
+  },
+  "5RHk9mtGtR1zvqMcZSZtng": {
+    "artist": "PinocchioP, Hatsune Miku, Kasane Teto",
+    "deezer_artist": "PINOCCHIOP",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3418286741,
+    "deezer_title": "Don't Believe in T (feat. HATSUNE MIKU & KASANE TETO)",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Don't Believe in T (feat. HATSUNE MIKU & KASANE TETO)"
+  },
+  "5TYJWkRFmqdO7OilTQgfgx": {
+    "artist": "MIMI, Kasane Teto",
+    "deezer_artist": "Mimi",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3520472701,
+    "deezer_title": "Magic Maid (feat. KASANE TETO)",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Magic Maid (feat. KASANE TETO)"
+  },
+  "5WHwVdTQNWdI8MdLCaibgH": {
+    "artist": "AJR",
+    "deezer_artist": "AJR",
+    "deezer_id": 2526407711,
+    "deezer_title": "2085",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "2085"
+  },
+  "5XivEexP5g4mYhkeZ2JMT1": {
+    "artist": "Rich Brian",
+    "deezer_artist": "Rich Brian",
+    "deezer_id": 3346769051,
+    "deezer_title": "Senja",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Senja"
+  },
+  "5ZeTXi7uJgTlZJVqljyqHY": {
+    "artist": "Yoshida Yasei",
+    "deezer_artist": "Yoshida Yasei",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2569273282,
+    "deezer_title": "Override",
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Override"
+  },
+  "5an1RVI4IDE9xP7iBRVssg": {
+    "artist": "DECO*27, Hatsune Miku",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "モニタリング (Best Friend Remix) (feat. 初音ミク)"
+  },
+  "5c0KXkqwOFwa7HgHcRi9di": {
+    "artist": "alilo",
+    "deezer_artist": "alilo",
+    "deezer_id": 4143303881,
+    "deezer_title": "Herzen In Den Augen",
+    "genres": [
+      "Electro",
+      "Dance"
+    ],
+    "match": "exact",
+    "title": "Herzen In Den Augen"
+  },
+  "5jvk045Ry7OX5BhPKfzHSJ": {
+    "artist": "natori",
+    "deezer_artist": "natori",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3802065422,
+    "deezer_title": "Catherine",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "artist",
+    "source": "manual",
+    "title": "セレナーデ"
+  },
+  "5lKnZbdGCBViitE1Ce5TZh": {
+    "artist": "aespa",
+    "deezer_artist": "aespa",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2981668701,
+    "deezer_title": "Supernova",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Supernova"
+  },
+  "5nljjHjWM8JAs23KOK8Ki9": {
+    "artist": "FiNCH",
+    "deezer_artist": "FiNCH",
+    "deezer_id": 2300038815,
+    "deezer_title": "PASSWORD",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "PASSWORD"
+  },
+  "5nmIw3x63nyPhOxUaNSWuz": {
+    "artist": "88rising, Rich Brian",
+    "deezer_artist": "88rising",
+    "deezer_id": 2613867312,
+    "deezer_title": "History",
+    "genres": [
+      "R&B"
+    ],
+    "match": "loose",
+    "title": "History"
+  },
+  "5o126gjHW5VqsPQb7Rf2IM": {
+    "artist": "Daft Punk, Julian Casablancas",
+    "deezer_artist": "Daft Punk",
+    "deezer_id": 67238732,
+    "deezer_title": "Instant Crush (feat. Julian Casablancas)",
+    "genres": [
+      "Dance",
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Instant Crush (feat. Julian Casablancas)"
+  },
+  "5oWey6pj5PX80AFVuNWBrS": {
+    "artist": "Gregory Alan Isakov",
+    "deezer_artist": "Gregory Alan Isakov",
+    "deezer_id": 2858400182,
+    "deezer_title": "Appaloosa Bones",
+    "genres": [
+      "Folk"
+    ],
+    "match": "loose",
+    "title": "Appaloosa Bones"
+  },
+  "5p5bK3qF9ttryVxpxJvZYF": {
+    "artist": "Ax and the Hatchetmen",
+    "deezer_artist": "Ax and the Hatchetmen",
+    "deezer_id": 3379834451,
+    "deezer_title": "Hotel Room",
+    "genres": [
+      "Alternative",
+      "Indie Rock"
+    ],
+    "match": "exact",
+    "title": "Hotel Room"
+  },
+  "5pMMyQyob7rjYO9y8lD7Ey": {
+    "artist": "Gorillaz, Black Thought, Ajay Prasanna, Anoushka Shankar",
+    "deezer_artist": "Gorillaz",
+    "deezer_id": 3857373221,
+    "deezer_title": "The Sad God (feat. Black Thought, Ajay Prasanna and Anoushka Shankar)",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "The Sad God (feat. Black Thought, Ajay Prasanna and Anoushka Shankar)"
+  },
+  "5qfjjvUiG3CqouVpsg7xxC": {
+    "artist": "Widdly 2 Diddly, Marina Hova",
+    "deezer_artist": "Widdly 2 Diddly",
+    "deezer_id": 1267586442,
+    "deezer_title": "Men's Hair Club",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Men's Hair Club"
+  },
+  "5rdGpiqHWjz0ViaQ3ZEVmM": {
+    "artist": "Komuchiwa",
+    "deezer_genres": [],
+    "genres": [
+      "Jazz",
+      "Electro"
+    ],
+    "guess": true,
+    "match": null,
+    "source": "manual",
+    "title": "Baby Talk (Flying Beagle)"
+  },
+  "5u6y4u5EgDv0peILf60H5t": {
+    "artist": "Santana",
+    "deezer_artist": "Santana",
+    "deezer_id": 15437788,
+    "deezer_title": "Oye Como Va",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Oye Como Va"
+  },
+  "5w6EvyvomUSWsF430iixmc": {
+    "artist": "Kingo Hamada",
+    "deezer_artist": "Kingo Hamada",
+    "deezer_id": 608098752,
+    "deezer_title": "Machi No Dorufin",
+    "genres": [
+      "Pop"
+    ],
+    "match": "artist",
+    "title": "街のドルフィン"
+  },
+  "5wK0LFyoexTtmy84DxqAmA": {
+    "artist": "Dom Fera",
+    "deezer_artist": "Dom Fera",
+    "deezer_id": 2482068691,
+    "deezer_title": "Bottom Line",
+    "genres": [
+      "Alternative",
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Bottom Line"
+  },
+  "5yvVYFDUpbnjcnRBgjwTzM": {
+    "artist": "Tame Impala, JENNIE",
+    "deezer_artist": "Tame Impala",
+    "deezer_id": 3818963601,
+    "deezer_title": "Dracula (with JENNIE)",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "Dracula (with JENNIE)"
+  },
+  "5zA8vzDGqPl2AzZkEYQGKh": {
+    "artist": "Billy Joel",
+    "deezer_artist": "Billy Joel",
+    "deezer_id": 1025659,
+    "deezer_title": "Uptown Girl",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Uptown Girl"
+  },
+  "60nwvOMLA1uzLHz3CLp4Na": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1576170152,
+    "deezer_title": "Airplane pt.2",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Airplane pt.2"
+  },
+  "61FX2iQOlgHjTStwENyg0T": {
+    "artist": "Woo Ye Rin",
+    "deezer_genres": [],
+    "genres": [
+      "K-Indie",
+      "K-Pop"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Red Rose"
+  },
+  "62PSNt68BxMaxl9U50PIdW": {
+    "artist": "Masiwei, Higher Brothers, step.jad",
+    "deezer_artist": "Masiwei",
+    "deezer_id": 2613162492,
+    "deezer_title": "Crush On You (feat. step.jad)",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Crush On You (feat. step.jad)"
+  },
+  "62QKQ1q60ia1JdRq3z5QLe": {
+    "artist": "YOASOBI",
+    "deezer_artist": "YOASOBI",
+    "deezer_id": 4395195751,
+    "deezer_title": "KILLA",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "KILLA"
+  },
+  "62xU1NllqWBCbkZFTXEqzF": {
+    "artist": "Stray Kids",
+    "deezer_artist": "Stray Kids",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3516241231,
+    "deezer_title": "CEREMONY",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "CEREMONY"
+  },
+  "63T7DJ1AFDD6Bn8VzG6JE8": {
+    "artist": "The Rolling Stones",
+    "deezer_artist": "The Rolling Stones",
+    "deezer_id": 7818900,
+    "deezer_title": "Paint It, Black",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Paint It, Black"
+  },
+  "63guTqlCMP66ifj7ZdmQe4": {
+    "artist": "Shiro SAGISU",
+    "deezer_artist": "Shiro Sagisu",
+    "deezer_id": 889803862,
+    "deezer_title": "BAREFOOT IN THE PARK",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "BAREFOOT IN THE PARK"
+  },
+  "64QRkJ9ZL67XgmnbWl6OBs": {
+    "artist": "rejection, PANXI",
+    "deezer_genres": [],
+    "genres": [
+      "Electro",
+      "Films/Games"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "PERSONA"
+  },
+  "65krtHkaYLPr0mEbjL61UP": {
+    "artist": "Sade",
+    "deezer_artist": "Sade",
+    "deezer_id": 1030652052,
+    "deezer_title": "Kiss of Life",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Kiss of Life"
+  },
+  "65s5Aoi3PbEjMuHE2LlBYQ": {
+    "artist": "Klozer, Babylon, Newaile",
+    "deezer_artist": "klozer",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 4054285011,
+    "deezer_title": "More Than I Expected (feat. Babylon, Newaile)",
+    "genres": [
+      "R&B",
+      "Rap/Hip Hop"
+    ],
+    "guess": true,
+    "match": "loose",
+    "source": "manual",
+    "title": "More Than I Expected (feat. Babylon, Newaile)"
+  },
+  "68APF7rM3bIxKCjqeO1QSZ": {
+    "artist": "Khantrast",
+    "deezer_artist": "Khantrast",
+    "deezer_id": 3564143221,
+    "deezer_title": "ADD",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "ADD"
+  },
+  "69pyHCoBn4Ki0BzDJ2xPGI": {
+    "artist": "Jay Chou",
+    "deezer_artist": "Jay Chou",
+    "deezer_genres": [],
+    "deezer_id": 2602483632,
+    "deezer_title": "Rice Field (Live)",
+    "genres": [
+      "C-Pop"
+    ],
+    "match": "artist",
+    "source": "manual",
+    "title": "稻香"
+  },
+  "69xohKu8C1fsflYAiSNbwM": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1783253687,
+    "deezer_title": "Run BTS",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Run BTS"
+  },
+  "6BJHsLiE47Sk0wQkuppqhr": {
+    "artist": "Good Kid",
+    "deezer_artist": "Good Kid",
+    "deezer_id": 2520956781,
+    "deezer_title": "From The Start",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "From the Start"
+  },
+  "6CIQOFf01zQ9qJaqhD6rlH": {
+    "artist": "DECO*27, Hatsune Miku",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "ラビットホール (feat. 初音ミク)"
+  },
+  "6DX1571XvHNwRoqQJx6A8r": {
+    "artist": "WurtS",
+    "deezer_artist": "WurtS",
+    "deezer_id": 3057596651,
+    "deezer_title": "Lifestyle",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "artist",
+    "title": "ライフスタイル"
+  },
+  "6FNppy4HFoiGV2zssD19AS": {
+    "artist": "Yuno Miles",
+    "deezer_artist": "Yuno Miles",
+    "deezer_id": 3433027021,
+    "deezer_title": "Dookie On My Shoe",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Dookie On My Shoe"
+  },
+  "6G38IZWN4qvVqxavzepr0I": {
+    "artist": "KATSEYE",
+    "deezer_artist": "KATSEYE",
+    "deezer_id": 4332612232,
+    "deezer_title": "Bel Air",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Bel Air"
+  },
+  "6GPjo7NPabOKxdOR5zRl4I": {
+    "artist": "Jon Bellion, Luke Combs",
+    "deezer_genres": [],
+    "genres": [
+      "Pop"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "WHY (feat. Luke Combs)"
+  },
+  "6H0PLsSYMzDOqhLgyOlzIj": {
+    "artist": "Kenshi Yonezu",
+    "deezer_artist": "Kenshi Yonezu",
+    "deezer_id": 3655941052,
+    "deezer_title": "Tremolo",
+    "genres": [
+      "Rock"
+    ],
+    "match": "artist",
+    "title": "感電"
+  },
+  "6JpN5w95em8SODPiM7W2PH": {
+    "artist": "JAŸ-Z",
+    "deezer_artist": "JAŸ-Z",
+    "deezer_id": 381076511,
+    "deezer_title": "The Story of O.J.",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "exact",
+    "title": "The Story of O.J."
+  },
+  "6KPtG0aIKnSqszstXgH2NS": {
+    "artist": "Jon Bellion",
+    "deezer_artist": "Jon Bellion",
+    "deezer_id": 124600916,
+    "deezer_title": "All Time Low",
+    "genres": [
+      "Pop"
+    ],
+    "match": "artist",
+    "title": "WASH"
+  },
+  "6M6Tk58pQvABy6ru66dY3d": {
+    "artist": "Galantis",
+    "deezer_artist": "Galantis",
+    "deezer_id": 121107876,
+    "deezer_title": "No Money",
+    "genres": [
+      "Dance"
+    ],
+    "match": "exact",
+    "title": "No Money"
+  },
+  "6Mf9UqNMc22JktEOUn25ad": {
+    "artist": "Curtis Harding, Jazmine Sullivan",
+    "deezer_artist": "Curtis Harding",
+    "deezer_id": 2817563322,
+    "deezer_title": "Our Love (from the series Arcane League of Legends)",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Our Love - from the series Arcane League of Legends"
+  },
+  "6NBZu27n3cxEk4y4c2Kxi8": {
+    "artist": "bbno$, Ironmouse",
+    "deezer_artist": "bbno$",
+    "deezer_id": 3412086261,
+    "deezer_title": "1-800",
+    "genres": [
+      "Dance",
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "1-800"
+  },
+  "6NCylXeJcHOI908PjZDFcg": {
+    "artist": "Michael Wong",
+    "deezer_artist": "Michael Wong",
+    "deezer_id": 851922422,
+    "deezer_title": "永遠的一天",
+    "genres": [
+      "Pop"
+    ],
+    "match": "artist",
+    "title": "童話"
+  },
+  "6NarlZxW2farAip5P0Ig9p": {
+    "artist": "KATSEYE",
+    "deezer_artist": "KATSEYE",
+    "deezer_id": 3420412611,
+    "deezer_title": "Time Lapse",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "Time Lapse"
+  },
+  "6NednEstAW5wBsafpvIrn4": {
+    "artist": "Clamavi De Profundis",
+    "deezer_artist": "Clamavi De Profundis",
+    "deezer_id": 3394137121,
+    "deezer_title": "Halls of Victory",
+    "genres": [
+      "Classical"
+    ],
+    "match": "loose",
+    "title": "Halls of Victory"
+  },
+  "6RB9YvNyP0RZfCUcMtZELH": {
+    "artist": "Pharrell Williams",
+    "deezer_artist": "Pharrell Williams",
+    "deezer_genres": [
+      "Films/Games",
+      "Pop"
+    ],
+    "deezer_id": 103446218,
+    "deezer_title": "Freedom",
+    "genres": [
+      "Pop",
+      "R&B"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Freedom"
+  },
+  "6RlkEHM3PohEge8Lfhe9Cs": {
+    "artist": "YOASOBI",
+    "deezer_artist": "YOASOBI",
+    "deezer_id": 3716221682,
+    "deezer_title": "アドレナ",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "アドレナ"
+  },
+  "6T80kNfM3iJMRO6uzeOzRG": {
+    "artist": "BBpanzu",
+    "deezer_artist": "bbpanzu",
+    "deezer_id": 4033058411,
+    "deezer_title": "Bang Bang Bang",
+    "genres": [
+      "Electro"
+    ],
+    "match": "exact",
+    "title": "Bang Bang Bang"
+  },
+  "6UeSC8jEhf9XmUL8EX2rni": {
+    "artist": "K/DA, League of Legends, i-dle, Mimi Webb, Sophie Powers, MIYEON, SOYEON",
+    "deezer_artist": "K/DA",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 4355544932,
+    "deezer_title": "FIRESTARTER",
+    "genres": [
+      "K-Pop",
+      "Films/Games"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "FIRESTARTER"
+  },
+  "6Wu19AEKVNs5bJFuhZb4EZ": {
+    "artist": "Gregory Alan Isakov",
+    "deezer_artist": "Gregory Alan Isakov",
+    "deezer_id": 69010087,
+    "deezer_title": "Second Chances",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "exact",
+    "title": "Second Chances"
+  },
+  "6Yu1OL8I0D4vjOzYdsXYGK": {
+    "artist": "The Strokes",
+    "deezer_artist": "The Strokes",
+    "deezer_id": 14880827,
+    "deezer_title": "12:51",
+    "genres": [
+      "Pop",
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "12:51"
+  },
+  "6dgUya35uo964z7GZXM07g": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_genres": [],
+    "deezer_id": 2526407891,
+    "deezer_title": "A Nonsense Christmas",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Nonsense"
+  },
+  "6etwirSInfuJrSOlogS6Sh": {
+    "artist": "Estelle, Kanye West",
+    "deezer_artist": "Estelle",
+    "deezer_id": 1855507607,
+    "deezer_title": "American Boy",
+    "genres": [
+      "R&B"
+    ],
+    "match": "exact",
+    "title": "American Boy"
+  },
+  "6fkKE64pnzbgocwCj9dQ1D": {
+    "artist": "Wendy's, Chloe Kinnon",
+    "deezer_artist": "Wendy's",
+    "deezer_id": 4289108142,
+    "deezer_title": "Salt in the Wound (feat. Chloe Kinnon)",
+    "genres": [
+      "Alternative",
+      "Indie Rock"
+    ],
+    "match": "loose",
+    "title": "Salt in the Wound (feat. Chloe Kinnon)"
+  },
+  "6gH2V6XzhDXfTqml6c2w4Z": {
+    "artist": "Suki Waterhouse",
+    "deezer_artist": "Suki Waterhouse",
+    "deezer_id": 1954144297,
+    "deezer_title": "Johanna",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Johanna"
+  },
+  "6lKRMylSZMtA7EqPl0pcdI": {
+    "artist": "MARINA",
+    "deezer_artist": "MARINA",
+    "deezer_id": 5438970,
+    "deezer_title": "Are You Satisfied?",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Are You Satisfied?"
+  },
+  "6mKaNg1v51FnI69OFPfTnP": {
+    "artist": "Lee Jin Ah",
+    "deezer_artist": "Lee Jin Ah",
+    "deezer_genres": [
+      "Asian Music",
+      "Jazz"
+    ],
+    "deezer_id": 2452787525,
+    "deezer_title": "Mystery Village",
+    "genres": [
+      "K-Indie"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Mystery Village"
+  },
+  "6n05BgVkxxz2k5ICZYa2PH": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 2185094107,
+    "deezer_title": "Fast Times",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Fast Times"
+  },
+  "6oBDhkYQDhFS2q0wQ6xZLO": {
+    "artist": "Hearts2Hearts",
+    "deezer_artist": "Hearts2Hearts",
+    "deezer_genres": [
+      "Asian Music",
+      "Pop"
+    ],
+    "deezer_id": 3557694151,
+    "deezer_title": "Pretty Please",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Pretty Please"
+  },
+  "6oUUmBcUbZa5O48V5pjgAD": {
+    "artist": "KATSEYE",
+    "deezer_artist": "KATSEYE",
+    "deezer_id": 4332612222,
+    "deezer_title": "Hootie Frutti",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Hootie Frutti"
+  },
+  "6r3zLkCAwaVTByfo5zKbvn": {
+    "artist": "Khantrast",
+    "deezer_artist": "Khantrast",
+    "deezer_id": 4170358292,
+    "deezer_title": "Serve",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Serve"
+  },
+  "6rgMOrZmsa3eKZfRSw1587": {
+    "artist": "DPR IAN",
+    "deezer_artist": "DPR IAN",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1830292767,
+    "deezer_title": "Calico",
+    "genres": [
+      "K-Indie",
+      "Alternative"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Calico"
+  },
+  "6rsXDS9vzAFkCllFxHCDLG": {
+    "artist": "Will Stetson",
+    "deezer_artist": "Will Stetson",
+    "deezer_id": 1477065102,
+    "deezer_title": "Goodbye Sengen",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Goodbye Sengen"
+  },
+  "6rwOn0PdmvFuCD64vJUTZL": {
+    "artist": "ØZI, 9m88",
+    "deezer_artist": "ØZI",
+    "deezer_id": 3270725201,
+    "deezer_title": "BLEU (feat. 9m88)",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "BLEU (feat. 9m88)"
+  },
+  "6siTIXnyY4ChY2jrdDKhML": {
+    "artist": "Ludvig Forssell",
+    "deezer_artist": "Ludvig Forssell",
+    "deezer_id": 621151742,
+    "deezer_title": "Happy Birthday Karaoke",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "loose",
+    "title": "Happy Birthday"
+  },
+  "6t7WriKgVszATnrdBKSUAf": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1560786062,
+    "deezer_title": "Just One Day",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Just One Day"
+  },
+  "6te9jqAYbzj2VAcdXqmpfO": {
+    "artist": "Zekk, poplavor, Such",
+    "deezer_artist": "Zekk",
+    "deezer_genres": [],
+    "deezer_id": 1119283952,
+    "deezer_title": "DROPS (feat. Such)",
+    "genres": [
+      "Electro",
+      "Films/Games"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "DROPS (feat. Such)"
+  },
+  "6uJaTP7EbaHXJ5PM09s0uV": {
+    "artist": "Kolohe Kai",
+    "deezer_artist": "Kolohe Kai",
+    "deezer_id": 9169360,
+    "deezer_title": "Cool Down",
+    "genres": [
+      "Pop",
+      "World"
+    ],
+    "match": "exact",
+    "title": "Cool Down"
+  },
+  "6udjsZ2dlhwgXFhF5GugqN": {
+    "artist": "Corb Lund",
+    "deezer_artist": "Corb Lund",
+    "deezer_id": 2369019105,
+    "deezer_title": "Family Reunion",
+    "genres": [
+      "Country"
+    ],
+    "match": "loose",
+    "title": "Family Reunion"
+  },
+  "6wOazYrDGLhMAhwU6RArlg": {
+    "artist": "ヴィヴィ(Vo.八木海莉)",
+    "deezer_genres": [],
+    "genres": [
+      "Anime"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "Sing My Pleasure"
+  },
+  "6woV8uWxn7rcLZxJKYruS1": {
+    "artist": "Kocchi no Kento",
+    "deezer_artist": "Kocchi no Kento",
+    "deezer_genres": [
+      "Asian Music",
+      "R&B"
+    ],
+    "deezer_id": 2791278322,
+    "deezer_title": "Hai Yorokonde",
+    "genres": [
+      "J-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Hai Yorokonde"
+  },
+  "6xE6ZWzK1YDDSYzqOCoQlz": {
+    "artist": "Electric Light Orchestra",
+    "deezer_artist": "Electric Light Orchestra",
+    "deezer_id": 13816436,
+    "deezer_title": "Last Train to London",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Last Train to London"
+  },
+  "6yXpwjetLHEUNHmV7jFlkg": {
+    "artist": "WISUE",
+    "deezer_artist": "WISUE",
+    "deezer_id": 3504816971,
+    "deezer_title": "Sunny day",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Sunny day"
+  },
+  "6yyjU86kQpxVW9RMUdgGfv": {
+    "artist": "RESCENE",
+    "deezer_artist": "RESCENE",
+    "deezer_genres": [
+      "Asian Music",
+      "Electro"
+    ],
+    "deezer_id": 3651343562,
+    "deezer_title": "Bloom",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Bloom"
+  },
+  "6zafxiHm5C24EJzlV9Rupa": {
+    "artist": "ZUTOMAYO",
+    "deezer_artist": "ZUTOMAYO",
+    "deezer_id": 583305212,
+    "deezer_title": "Saturn",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Saturn"
+  },
+  "72uSoNIf7eScfGZFQjNHrR": {
+    "artist": "Eve",
+    "deezer_artist": "Eve",
+    "deezer_id": 1204341232,
+    "deezer_title": "Dramaturgy",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "Dramaturgy"
+  },
+  "73ye7F9Ub51dQ3CrnCHFhr": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_genres": [],
+    "deezer_id": 2526407891,
+    "deezer_title": "A Nonsense Christmas",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "A Nonsense Christmas"
+  },
+  "77Gyctcku69jSlSSYhZEkh": {
+    "artist": "Sabrina Carpenter",
+    "deezer_artist": "Sabrina Carpenter",
+    "deezer_id": 2185094027,
+    "deezer_title": "Vicious",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "Vicious"
+  },
+  "77e58Zc24wb6tYiTVggv5r": {
+    "artist": "Makkeroni",
+    "deezer_artist": "Makkeroni",
+    "deezer_id": 3984056881,
+    "deezer_title": "Can Can World (Seb Extended Mix)",
+    "genres": [
+      "Electro",
+      "Dance"
+    ],
+    "match": "loose",
+    "title": "Can Can World - Seb Version"
+  },
+  "799zCg04fIPgcbmplT3ecQ": {
+    "artist": "Mad Tsai",
+    "deezer_artist": "Mad Tsai",
+    "deezer_id": 2526941311,
+    "deezer_title": "boys beware",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "boys beware"
+  },
+  "79V78aPtRh3XkqdN5b8NZk": {
+    "artist": "The Crane Wives",
+    "deezer_artist": "The Crane Wives",
+    "deezer_id": 2887162232,
+    "deezer_title": "Tongues & Teeth",
+    "genres": [
+      "Folk"
+    ],
+    "match": "exact",
+    "title": "Tongues & Teeth"
+  },
+  "7AN7dJCtHqbL7f76QGyraa": {
+    "artist": "Stray Kids",
+    "deezer_artist": "Stray Kids",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 4204153972,
+    "deezer_title": "This & That",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "This & That"
+  },
+  "7AhMVnj6N89jmuCKNyr0AZ": {
+    "artist": "Masayuki Suzuki, 伊原六花",
+    "deezer_artist": "Masayuki Suzuki",
+    "deezer_id": 976086872,
+    "deezer_title": "Love Dramatic",
+    "genres": [
+      "R&B"
+    ],
+    "match": "artist",
+    "title": "ラブ・ドラマティック"
+  },
+  "7BeSoRTRWMDng12YJuzBPc": {
+    "artist": "DECO*27, Hatsune Miku",
+    "deezer_genres": [],
+    "genres": [
+      "Vocaloid"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "あいたい星人 (feat. 初音ミク)"
+  },
+  "7CXkEBbTmWkOHH9eJlTD8v": {
+    "artist": "EverythingMan",
+    "deezer_genres": [],
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "guess": true,
+    "match": null,
+    "source": "manual",
+    "title": "iceman"
+  },
+  "7FxshQAsTWmogWU959hz3T": {
+    "artist": "Dreamcatcher",
+    "deezer_artist": "Dreamcatcher",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3948621121,
+    "deezer_title": "Scream",
+    "genres": [
+      "K-Pop",
+      "Rock"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Scream"
+  },
+  "7GVvj4zJNVuBJSl6StEfn5": {
+    "artist": "Steely Dan",
+    "deezer_artist": "Steely Dan",
+    "deezer_id": 1987726217,
+    "deezer_title": "Only A Fool Would Say That",
+    "genres": [
+      "Rock"
+    ],
+    "match": "exact",
+    "title": "Only A Fool Would Say That"
+  },
+  "7Hp29LdH3DaCi9dr6nV2SY": {
+    "artist": "Masiwei, Higher Brothers",
+    "deezer_artist": "Masiwei",
+    "deezer_id": 2613181082,
+    "deezer_title": "Prince Charming",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Prince Charming"
+  },
+  "7JPy4bazl7lawGuikKtb2n": {
+    "artist": "マーベラスサンデー (CV. 三宅麻理恵)",
+    "deezer_genres": [],
+    "genres": [
+      "Anime",
+      "Films/Games"
+    ],
+    "match": null,
+    "source": "manual",
+    "title": "マーベラスサンデータイム☆★"
+  },
+  "7K3oYLroJb1bK9qW2YiK4j": {
+    "artist": "ALI, Hannya",
+    "deezer_artist": "ALI",
+    "deezer_id": 2724476802,
+    "deezer_title": "Professionalism",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "loose",
+    "title": "Professionalism"
+  },
+  "7KwZNVEaqikRSBSpyhXK2j": {
+    "artist": "The Notorious B.I.G.",
+    "deezer_artist": "The Notorious B.I.G.",
+    "deezer_id": 3616651,
+    "deezer_title": "Hypnotize (2007 Remaster)",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Hypnotize - 2014 Remaster"
+  },
+  "7LFwi4RolcCPnVEXXXVfQP": {
+    "artist": "GFRIEND",
+    "deezer_artist": "Gfriend",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3166764401,
+    "deezer_title": "Season of Memories",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Season of Memories"
+  },
+  "7aQjPecQdIuNd1sz3KCDhD": {
+    "artist": "The Cardigans",
+    "deezer_artist": "The Cardigans",
+    "deezer_id": 910474,
+    "deezer_title": "Lovefool",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Lovefool"
+  },
+  "7cv9nrsr3Gy17UPW2TK5ej": {
+    "artist": "tuki.",
+    "deezer_artist": "tuki.",
+    "deezer_id": 2585738212,
+    "deezer_title": "地獄恋文 - Inferno Love Letter",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "地獄恋文 - Inferno Love Letter"
+  },
+  "7eGuPhpdS8sBjPJNuAShUX": {
+    "artist": "Ariana Grande, Cynthia Erivo",
+    "deezer_artist": "Ariana Grande",
+    "deezer_id": 3100315991,
+    "deezer_title": "What Is This Feeling?",
+    "genres": [
+      "Films/Games"
+    ],
+    "match": "exact",
+    "title": "What Is This Feeling?"
+  },
+  "7eOtKm3fNAeAhAoIZmJuEY": {
+    "artist": "Fanfare Ciocarlia",
+    "deezer_artist": "Fanfare Ciocarlia",
+    "deezer_genres": [],
+    "deezer_id": 37622891,
+    "deezer_title": "Moliendo Café",
+    "genres": [
+      "World",
+      "Jazz"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Moliendo Café"
+  },
+  "7en6ZODJ7STm2ocxqKoYZs": {
+    "artist": "ZEROBASEONE",
+    "deezer_artist": "ZEROBASEONE",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3186406941,
+    "deezer_title": "Doctor! Doctor!",
+    "genres": [
+      "K-Pop"
+    ],
+    "match": "exact",
+    "source": "manual",
+    "title": "Doctor! Doctor!"
+  },
+  "7fQxCHokVeZEJqYxmhTyVv": {
+    "artist": "Kishi Bashi",
+    "deezer_artist": "Kishi Bashi",
+    "deezer_id": 130655196,
+    "deezer_title": "Honeybody",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "loose",
+    "title": "Honeybody"
+  },
+  "7jRBeWs7TvE8N8W4tEk3nb": {
+    "artist": "Taeko Onuki",
+    "deezer_artist": "Taeko Onuki",
+    "deezer_genres": [
+      "Asian Music",
+      "Pop"
+    ],
+    "deezer_id": 3579950791,
+    "deezer_title": "Summer Connection",
+    "genres": [
+      "City Pop"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Summer Connection"
+  },
+  "7jXoUqjqJVQGHDBs9ZGy08": {
+    "artist": "Cody・Lee(李)",
+    "deezer_artist": "Cody・Lee(李)",
+    "deezer_id": 1146336612,
+    "deezer_title": "我愛你",
+    "genres": [
+      "Rock"
+    ],
+    "match": "loose",
+    "title": "我愛你"
+  },
+  "7lH4oDGEgmC292H3fcbwJl": {
+    "artist": "Ange Katrina",
+    "deezer_artist": "Ange Katrina",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 2035712747,
+    "deezer_title": "Alche Miss Katrina",
+    "genres": [
+      "J-Pop",
+      "Jazz"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Alche Miss Katrina"
+  },
+  "7oq1JrMA1decSSpvap9Fyt": {
+    "artist": "The Oh Hellos",
+    "deezer_artist": "The Oh Hellos",
+    "deezer_id": 1343803162,
+    "deezer_title": "Thus Always To Tyrants",
+    "genres": [
+      "Alternative",
+      "Folk"
+    ],
+    "match": "exact",
+    "title": "Thus Always To Tyrants"
+  },
+  "7sMRDjjwsB7wQEBOkdfg0i": {
+    "artist": "sakanaction",
+    "deezer_artist": "Sakanaction",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 3231818961,
+    "deezer_title": "Kaiju",
+    "genres": [
+      "J-Rock"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Kaiju"
+  },
+  "7t8KM7hbYYZKlemuGnlJrC": {
+    "artist": "AJR",
+    "deezer_artist": "AJR",
+    "deezer_id": 3880086581,
+    "deezer_title": "A Dog Song",
+    "genres": [
+      "Alternative",
+      "Indie Pop"
+    ],
+    "match": "loose",
+    "title": "A Dog Song"
+  },
+  "7v6Xw1GwTb1m9y7xyXwLhf": {
+    "artist": "MC MONG, Mellow",
+    "deezer_artist": "MC Mong",
+    "deezer_genres": [
+      "Asian Music"
+    ],
+    "deezer_id": 1606593612,
+    "deezer_title": "Sick enough to die (Feat. JAMIE)",
+    "genres": [
+      "K-Hip Hop/R&B"
+    ],
+    "match": "loose",
+    "source": "manual",
+    "title": "Sick Enough to Die (Feat. Mellow)"
+  },
+  "7xLfmCx9jcZNgzlIK7NupN": {
+    "artist": "late night drive home",
+    "deezer_artist": "late night drive home",
+    "deezer_id": 1664120082,
+    "deezer_title": "Stress Relief",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "Stress Relief"
+  },
+  "7yiOte1eSM0npbr8sEIuzs": {
+    "artist": "AISHA, Arc System Works",
+    "deezer_artist": "Aisha",
+    "deezer_genres": [],
+    "deezer_id": 1882379887,
+    "deezer_title": "The Town Inside Me",
+    "genres": [
+      "Films/Games"
+    ],
+    "guess": true,
+    "match": "loose",
+    "source": "manual",
+    "title": "The Town Inside Me"
+  },
+  "7ywfu5Bo7wKZW2WMwLpSOg": {
+    "artist": "ALI, AKLO",
+    "deezer_artist": "ALI",
+    "deezer_id": 1093607442,
+    "deezer_title": "LOST IN PARADISE (Jujutsu Kaisen Ending Theme Song)",
+    "genres": [
+      "Alternative"
+    ],
+    "match": "exact",
+    "title": "LOST IN PARADISE"
+  }
+}
