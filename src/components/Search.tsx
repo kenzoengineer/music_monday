@@ -56,6 +56,15 @@ const Search = ({ entries }: GenericPaneProps) => {
   const [person, setPerson] = useState<Name | null>(null);
   const [open, setOpen] = useState<string | null>(null);
 
+  // the judge is whoever didn't submit that week
+  const judges: Record<string, Name | undefined> = {};
+  for (const date of new Set(entries.map((e) => e.date))) {
+    const submitters = entries
+      .filter((e) => e.date === date)
+      .map((e) => e.name);
+    judges[date] = NAMES.find((n) => !submitters.includes(n));
+  }
+
   const tokens = normalize(query).split(/\s+/).filter(Boolean);
   const results = entries
     .filter((e) => !person || e.name === person)
@@ -115,6 +124,16 @@ const Search = ({ entries }: GenericPaneProps) => {
                     {e.winner && (
                       <span className="ml-2 text-xs text-zinc-900 bg-amber-200 rounded-sm px-1 align-middle">
                         won
+                      </span>
+                    )}
+                    {judges[e.date] && (
+                      <span className="ml-2 text-xs bg-zinc-700 rounded-sm px-1 align-middle font-normal">
+                        judge{" "}
+                        <span
+                          className={`font-bold ${NAME_TEXT_COLOR[judges[e.date]!]}`}
+                        >
+                          {judges[e.date]}
+                        </span>
                       </span>
                     )}
                   </p>
