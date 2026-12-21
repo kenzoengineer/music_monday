@@ -1,14 +1,17 @@
 import { useEffect, useState } from "react";
 import PaneGrid from "./components/PaneGrid";
 import Profiles from "./components/Profiles";
+import Search from "./components/Search";
 import { processFile } from "./script";
 import type { Entry } from "./types";
 
-const TABS = { stats: "Stats", profiles: "Profiles" } as const;
+const TABS = { stats: "Stats", profiles: "Profiles", songs: "Songs" } as const;
 type Tab = keyof typeof TABS;
 
-const tabFromHash = (): Tab =>
-  window.location.hash === "#profiles" ? "profiles" : "stats";
+const tabFromHash = (): Tab => {
+  const hash = window.location.hash.slice(1);
+  return hash in TABS ? (hash as Tab) : "stats";
+};
 
 function App() {
   const [entries, setEntries] = useState<Entry[]>([]);
@@ -43,11 +46,9 @@ function App() {
               </a>
             ))}
           </nav>
-          {tab === "stats" ? (
-            <PaneGrid entries={entries} />
-          ) : (
-            <Profiles entries={entries} />
-          )}
+          {tab === "stats" && <PaneGrid entries={entries} />}
+          {tab === "profiles" && <Profiles entries={entries} />}
+          {tab === "songs" && <Search entries={entries} />}
         </div>
       </main>
     </div>
