@@ -1,6 +1,7 @@
 import Papa from "papaparse";
 import csvText from "./winners.csv?raw";
 import genresJson from "./genres.json";
+import romanizedJson from "./romanized.json";
 import type { Entry } from "./types";
 import { useEffect, useState } from "react";
 
@@ -21,6 +22,14 @@ const trackIdOf = (link: string) => link.match(/\/track\/([a-zA-Z0-9]+)/)?.[1];
 export const genresOf = (link: string): string[] => {
   const trackId = trackIdOf(link);
   return trackId ? (GENRES[trackId]?.genres ?? []) : [];
+};
+
+const ROMANIZED = romanizedJson as Record<string, string[]>;
+
+// romaji and pinyin readings for songs with japanese or chinese text
+export const romanizedOf = (link: string): string[] => {
+  const trackId = trackIdOf(link);
+  return trackId ? (ROMANIZED[trackId] ?? []) : [];
 };
 
 export const countGenres = (entries: Entry[]) => {

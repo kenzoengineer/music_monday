@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { NAME_TEXT_COLOR } from "../colors";
-import { genresOf } from "../script";
+import { genresOf, romanizedOf } from "../script";
 import type { GenericPaneProps, Name } from "../types";
 import SpotifyEmbed from "./SpotifyEmbed";
 
@@ -60,7 +60,9 @@ const Search = ({ entries }: GenericPaneProps) => {
   const results = entries
     .filter((e) => !person || e.name === person)
     .map((e, i) => {
-      const haystack = normalize(`${e.title} ${e.artist}`);
+      const haystack = normalize(
+        [e.title, e.artist, ...romanizedOf(e.song)].join(" "),
+      );
       const words = haystack.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
       const cost = tokens.reduce(
         (sum, t) => sum + tokenCost(t, haystack, words),
