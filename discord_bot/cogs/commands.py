@@ -1,9 +1,12 @@
+import aiohttp
 import discord
 import io
 from discord.ext import commands
 from discord import app_commands
 from util.state import StateBot
 from util.embeds import Embeds
+from util.history import past_submissions
+from util.spotify import ResolveError, resolve_track_id, track_id, track_link
 from util.views import JudgeView
 from util.gifs import perform_gif_overlay
 from random import shuffle
@@ -51,16 +54,62 @@ class Commands(commands.Cog):
                 ephemeral=True,
             )
 
-        self.bot.state.add_submission(interaction.user.id, song)
+        # anything that isn't a plain track link needs a network lookup, which can
+        # blow past discord's 3s reply window, so defer first
+        tid = track_id(song)
+        deferred = tid is None
+        if deferred:
+            await interaction.response.defer(ephemeral=True, thinking=True)
+            try:
+                async with aiohttp.ClientSession() as session:
+                    tid = await resolve_track_id(session, song)
+            except ResolveError as e:
+                return await interaction.followup.send(
+                    embed=Embeds.error(str(e)), ephemeral=True
+                )
+
+        error = self.duplicate_error(interaction.user.id, tid)
+        if error:
+            if deferred:
+                return await interaction.followup.send(
+                    embed=Embeds.error(error), ephemeral=True
+                )
+            return await interaction.response.send_message(
+                embed=Embeds.error(error), ephemeral=True
+            )
+
+        self.bot.state.add_submission(interaction.user.id, track_link(tid))
 
         if self.TOTAL_SUBMISSIONS == len(self.bot.state.get_all_submissions()):
             await interaction.channel.send(
                 content=f"<@{self.get_judge()[1]}>, all songs have been submitted, you can now judge with `/submissions`"
             )
 
-        return await interaction.response.send_message(
-            embed=Embeds.emphasis(title="Submission received", body="Thank you!")
-        )
+        received = Embeds.emphasis(title="Submission received", body="Thank you!")
+        if deferred:
+            # the deferred reply is ephemeral, so announce publicly separately
+            await interaction.followup.send(embed=received, ephemeral=True)
+            return await interaction.channel.send(
+                embed=Embeds.emphasis(
+                    title="Submission received",
+                    body=f"<@{interaction.user.id}> submitted a song",
+                )
+            )
+        return await interaction.response.send_message(embed=received)
+
+    def duplicate_error(self, user_id: int, tid: str) -> str | None:
+        for other_id, link in self.bot.state.get_todays_submissions().items():
+            if other_id != user_id and track_id(link) == tid:
+                return "Someone already submitted this song this week, pick another one!"
+
+        past = past_submissions(tid)
+        if past:
+            lines = "\n".join(
+                f"- {r['name']} on {r['date']} ({'won' if r['winner'] == '1' else 'lost'})"
+                for r in past
+            )
+            return f"This song has already been submitted:\n{lines}\nPick another one!"
+        return None
 
     @app_commands.command(
         name="submissions",

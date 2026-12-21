@@ -37,6 +37,11 @@ class State:
     def get_all_submissions(self):
         return self.submissions
 
+    def get_todays_submissions(self) -> submissions_map:
+        if self.submission_date != self.get_date_today():
+            return dict()
+        return self.submissions
+
     def clear_all_submissions(self):
         self.submissions = dict()
 
