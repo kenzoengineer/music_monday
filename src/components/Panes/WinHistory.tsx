@@ -3,6 +3,7 @@ import Pane from "../Pane";
 import { Tooltip } from "react-tooltip";
 import SpotifyEmbed from "../SpotifyEmbed";
 import { useWindowDimension } from "../../script";
+import { NAME_BG_COLOR, NAME_TEXT_COLOR } from "../../colors";
 
 const SONG_TOOLTIP = "song-tooltip";
 
@@ -20,20 +21,10 @@ const WinHistory = ({ entries }: GenericPaneProps) => {
   }
   console.log(history);
   const colorMap: Record<Name | "", string> = {
-    Ken: "text-lime-600",
-    Kevin: "text-cyan-600",
-    Artom: "text-violet-600",
-    Andrew: "text-red-600",
-    Souren: "text-yellow-600",
+    ...NAME_TEXT_COLOR,
     "": "text-zinc-700",
   };
-  const backgroundMap: Record<Name, string> = {
-    Ken: "bg-lime-600",
-    Kevin: "bg-cyan-600",
-    Artom: "bg-violet-600",
-    Andrew: "bg-red-600",
-    Souren: "bg-yellow-600",
-  };
+  const backgroundMap = NAME_BG_COLOR;
   return (
     <Pane title="Winner History" description={`Last ${MAX} weeks`}>
       <div className="flex gap-x-2 mb-4 -mt-2">

@@ -1,5 +1,6 @@
 import Papa from "papaparse";
 import csvText from "./winners.csv?raw";
+import genresJson from "./genres.json";
 import type { Entry } from "./types";
 import { useEffect, useState } from "react";
 
@@ -13,9 +14,17 @@ export const processFile = async (): Promise<Entry[]> => {
   return data;
 };
 
+const GENRES = genresJson as Record<string, { genres: string[] }>;
+
+const trackIdOf = (link: string) => link.match(/\/track\/([a-zA-Z0-9]+)/)?.[1];
+
+export const genresOf = (link: string): string[] => {
+  const trackId = trackIdOf(link);
+  return trackId ? GENRES[trackId]?.genres ?? [] : [];
+};
+
 export const linkToEmbedLink = (link: string) => {
-  const match = link.match(/\/track\/([a-zA-Z0-9]+)/);
-  const trackId = match?.[1];
+  const trackId = trackIdOf(link);
 
   if (!trackId) return link;
 
