@@ -1,7 +1,15 @@
+import asyncio
+import csv
+import io
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+import aiohttp
 import discord
 from discord.ext import commands
 
 from util.embeds import Embeds
+from util.spotify import fetch_track
 
 # ya this is duplicated in commands but whatever
 NAMES = ["Souren", "Kevin", "Ken", "Artom", "Andrew"]
@@ -36,17 +44,23 @@ class SongButton(discord.ui.Button):
             )
         )
         await interaction.channel.send(content=f"{self.songs[self.index]}")
-        # generate 4 lines of csv as a string to be added to the winners.csv file
-        # csv should have the format submitter_name, song_link, date YYYY-MM-DD, winner (0 or 1)
-        csv_string = ""
-        from datetime import datetime
+        # csv rows for winners.csv: name,song,date,winner,title,artist
+        # title/artist are left blank if the lookup fails, enrich_songs.py fills them later
+        today = datetime.now(ZoneInfo("America/New_York")).date()
+        monday = today - timedelta(days=today.weekday())
 
-        today = datetime.now().date()
-        for key in self.songs:
-            name = ID_NAMES_MAP[str(key)] if str(key) in ID_NAMES_MAP else "Unknown"
-            if key == self.index:
-                csv_string += f"{name},{self.songs[key]},{today},1\n"
-            else:
-                csv_string += f"{name},{self.songs[key]},{today},0\n"
-        await interaction.channel.send(content=f"```csv\n{csv_string}```")
+        keys = list(self.songs)
+        async with aiohttp.ClientSession() as session:
+            metas = await asyncio.gather(
+                *(fetch_track(session, self.songs[key]) for key in keys)
+            )
+
+        buf = io.StringIO()
+        writer = csv.writer(buf, lineterminator="\n")
+        for key, meta in zip(keys, metas):
+            name = ID_NAMES_MAP.get(str(key), "Unknown")
+            title, artist = meta or ("", "")
+            song = self.songs[key].split("?")[0]
+            writer.writerow([name, song, monday, int(key == self.index), title, artist])
+        await interaction.channel.send(content=f"```csv\n{buf.getvalue()}```")
         self.view.stop()

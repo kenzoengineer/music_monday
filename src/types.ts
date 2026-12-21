@@ -5,6 +5,8 @@ export interface Entry {
   song: string;
   date: string;
   winner: boolean;
+  title: string;
+  artist: string;
 }
 
 export interface GenericPaneProps {
