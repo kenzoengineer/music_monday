@@ -66,6 +66,17 @@ const GenreBars = ({ title, genres, color, wins }: GenreBarsProps) => {
   );
 };
 
+// genre count vectors, 1 = identical taste, 0 = no genres in common
+const cosineSimilarity = (
+  a: Record<string, number>,
+  b: Record<string, number>,
+) => {
+  const dot = Object.keys(a).reduce((sum, k) => sum + a[k] * (b[k] ?? 0), 0);
+  const norm = (v: Record<string, number>) =>
+    Math.sqrt(Object.values(v).reduce((sum, x) => sum + x * x, 0));
+  return dot / (norm(a) * norm(b)) || 0;
+};
+
 interface ProfileCardProps {
   title: string;
   titleColor: string;
@@ -73,6 +84,7 @@ interface ProfileCardProps {
   stats: string[];
   submitted: Entry[];
   picks: Entry[];
+  similar?: [Name, number, number][];
 }
 
 const ProfileCard = ({
@@ -82,6 +94,7 @@ const ProfileCard = ({
   stats,
   submitted,
   picks,
+  similar,
 }: ProfileCardProps) => (
   <div className="border-zinc-700 border-4 rounded-lg px-6 py-4 flex flex-col gap-4">
     <div>
@@ -103,6 +116,27 @@ const ProfileCard = ({
       color={barColor}
       wins={countGenres(submitted.filter((e) => e.winner))}
     />
+    {similar && (
+      <div>
+        <h3 className="text-lg font-bold">Most similar taste</h3>
+        <p className="text-xs italic text-zinc-400 mb-2">
+          genre cosine similarity, votes in either direction
+        </p>
+        <div className="flex justify-end gap-2">
+          <p className="w-16 text-right text-xs text-zinc-400">similarity</p>
+          <p className="w-12 text-right text-xs text-zinc-400">votes</p>
+        </div>
+        {similar.map(([name, score, votes]) => (
+          <div className="flex gap-2 text-sm my-1" key={name}>
+            <p className={`flex-1 font-bold ${NAME_TEXT_COLOR[name]}`}>
+              {name}
+            </p>
+            <p className="w-16 text-right text-zinc-400">{score.toFixed(2)}</p>
+            <p className="w-12 text-right text-zinc-400">{votes}</p>
+          </div>
+        ))}
+      </div>
+    )}
   </div>
 );
 
@@ -112,11 +146,25 @@ const Profiles = ({ entries }: GenericPaneProps) => {
     (weeks[entry.date] ??= []).push(entry);
   }
   const winners = entries.filter((e) => e.winner);
+  const submittedBy = (name: Name) => entries.filter((e) => e.name === name);
+  const genreVectors = Object.fromEntries(
+    NAMES.map((name) => [name, countGenres(submittedBy(name))]),
+  ) as Record<Name, Record<string, number>>;
+  // [judge, winner] for each week, same pairs as the "who votes who" graph
+  const votes = Object.values(weeks).map((week) => [
+    NAMES.find((n) => !week.some((e) => e.name === n)),
+    week.find((e) => e.winner)?.name,
+  ]);
+  const votesBetween = (a: Name, b: Name) =>
+    votes.filter(
+      ([judge, winner]) =>
+        (judge === a && winner === b) || (judge === b && winner === a),
+    ).length;
 
   return (
     <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3 max-md:w-full">
       {NAMES.map((name) => {
-        const submitted = entries.filter((e) => e.name === name);
+        const submitted = submittedBy(name);
         // the judge is whoever didn't submit that week
         const picks = Object.values(weeks)
           .filter((week) => !week.some((e) => e.name === name))
@@ -126,6 +174,13 @@ const Profiles = ({ entries }: GenericPaneProps) => {
         const avgPlace =
           submitted.reduce((sum, e) => sum + weeks[e.date].indexOf(e) + 1, 0) /
           submitted.length;
+        const similar = NAMES.filter((other) => other !== name)
+          .map((other): [Name, number, number] => [
+            other,
+            cosineSimilarity(genreVectors[name], genreVectors[other]),
+            votesBetween(name, other),
+          ])
+          .sort((a, b) => b[1] - a[1]);
 
         return (
           <ProfileCard
@@ -141,6 +196,7 @@ const Profiles = ({ entries }: GenericPaneProps) => {
             ]}
             submitted={submitted}
             picks={picks}
+            similar={similar}
           />
         );
       })}
