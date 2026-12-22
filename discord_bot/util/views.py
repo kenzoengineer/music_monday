@@ -95,11 +95,8 @@ def guess_embed(
             f":{WORD_NUMBERS[idx]}: {song}\n{mark} {g.guessed} ({g.probability:.0%})"
             + ("" if g.guessed == g.actual else f", was {g.actual}")
         )
-    right = sum(g.guessed == g.actual for g in guesses)
     return Embeds.info(
-        title="The bot's guess at who sent what",
-        body="\n\n".join(lines),
-        footer=f"{right}/{len(guesses)} right. Backtested at ~67% of songs and ~44% of full weeks.",
+        title="The bot's guess at who sent what", body="\n\n".join(lines)
     )
 
 
