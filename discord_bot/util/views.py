@@ -1,7 +1,7 @@
 import asyncio
 import csv
 import io
-from datetime import datetime, timedelta
+from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 import aiohttp
@@ -9,6 +9,7 @@ import discord
 from discord.ext import commands
 
 from util.embeds import Embeds
+from util.publish import closest_monday, publish_week
 from util.spotify import fetch_track
 
 # ya this is duplicated in commands but whatever
@@ -46,8 +47,7 @@ class SongButton(discord.ui.Button):
         await interaction.channel.send(content=f"{self.songs[self.index]}")
         # csv rows for winners.csv: name,song,date,winner,title,artist
         # title/artist are left blank if the lookup fails, enrich_songs.py fills them later
-        today = datetime.now(ZoneInfo("America/New_York")).date()
-        monday = today - timedelta(days=today.weekday())
+        monday = closest_monday(datetime.now(ZoneInfo("America/New_York")).date())
 
         keys = list(self.songs)
         async with aiohttp.ClientSession() as session:
@@ -55,12 +55,34 @@ class SongButton(discord.ui.Button):
                 *(fetch_track(session, self.songs[key]) for key in keys)
             )
 
-        buf = io.StringIO()
-        writer = csv.writer(buf, lineterminator="\n")
+        rows = []
         for key, meta in zip(keys, metas):
             name = ID_NAMES_MAP.get(str(key), "Unknown")
             title, artist = meta or ("", "")
             song = self.songs[key].split("?")[0]
-            writer.writerow([name, song, monday, int(key == self.index), title, artist])
+            rows.append([name, song, str(monday), int(key == self.index), title, artist])
+
+        buf = io.StringIO()
+        csv.writer(buf, lineterminator="\n").writerows(rows)
         await interaction.channel.send(content=f"```csv\n{buf.getvalue()}```")
         self.view.stop()
+
+        task = asyncio.create_task(_publish(rows, monday, interaction.channel))
+        _background_tasks.add(task)
+        task.add_done_callback(_background_tasks.discard)
+
+
+# asyncio only keeps weak references to tasks, hold them until they finish
+_background_tasks: set[asyncio.Task] = set()
+
+
+async def _publish(rows: list[list], monday: date, channel: discord.abc.Messageable):
+    try:
+        summary = await publish_week(rows, monday)
+        await channel.send(embed=Embeds.info(title="Website updated", body=summary))
+    except Exception as e:
+        await channel.send(
+            embed=Embeds.error(
+                f"Couldn't publish this week to the website, the csv above can be added by hand.\n{e}"
+            )
+        )
