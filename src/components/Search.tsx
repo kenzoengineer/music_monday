@@ -51,6 +51,11 @@ const tokenCost = (token: string, haystack: string, words: string[]) => {
   return best <= max ? best : Infinity;
 };
 
+// music monday #1 was 2025-01-20, same numbering as the banner on the stats page
+const FIRST_MONDAY = Date.UTC(2025, 0, 20);
+const weekNumber = (date: string) =>
+  Math.round((Date.parse(date) - FIRST_MONDAY) / (7 * 24 * 60 * 60 * 1000)) + 1;
+
 const Search = ({ entries }: GenericPaneProps) => {
   const [query, setQuery] = useState("");
   const [person, setPerson] = useState<Name | null>(null);
@@ -145,8 +150,8 @@ const Search = ({ entries }: GenericPaneProps) => {
                 <p className={`w-16 font-bold ${NAME_TEXT_COLOR[e.name]}`}>
                   {e.name}
                 </p>
-                <p className="w-24 text-right text-sm text-zinc-400">
-                  {e.date}
+                <p className="w-32 text-right text-sm text-zinc-400">
+                  {e.date} (#{weekNumber(e.date)})
                 </p>
               </button>
               {open === key && (
