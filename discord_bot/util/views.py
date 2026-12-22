@@ -123,8 +123,7 @@ _background_tasks: set[asyncio.Task] = set()
 
 async def _publish(rows: list[list], monday: date, channel: discord.abc.Messageable):
     try:
-        summary = await publish_week(rows, monday)
-        await channel.send(embed=Embeds.info(title="Website updated", body=summary))
+        print(await publish_week(rows, monday))
     except Exception as e:
         await channel.send(
             embed=Embeds.error(
