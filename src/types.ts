@@ -11,4 +11,5 @@ export interface Entry {
 
 export interface GenericPaneProps {
   entries: Entry[];
+  className?: string;
 }

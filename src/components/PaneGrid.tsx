@@ -7,19 +7,13 @@ import WebPane from "./Panes/WebPane";
 
 const PaneGrid = ({ entries }: GenericPaneProps) => {
   return (
-    <div className="">
+    <div className="flex flex-col gap-4 max-md:w-full">
       <MostRecent />
-      <div className="flex gap-4 flex-wrap max-xl:hidden">
-        <Leaderboard entries={entries} />
-        <WinHistory entries={entries} />
-        <LastSubmission entries={entries} />
-        <WebPane entries={entries} />
-      </div>
-      <div className="flex gap-4 max-md:flex-col md:flex-wrap max-lg:justify-center max-md:items-center xl:hidden">
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         <Leaderboard entries={entries} />
         <LastSubmission entries={entries} />
-        <WebPane entries={entries} />
-        <WinHistory entries={entries} />
+        <WebPane entries={entries} className="md:col-span-2 xl:col-span-1" />
+        <WinHistory entries={entries} className="md:col-span-2 xl:col-span-3" />
       </div>
     </div>
   );

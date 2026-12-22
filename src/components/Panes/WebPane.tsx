@@ -2,17 +2,14 @@ import type { GenericPaneProps } from "../../types";
 import Pane from "../Pane";
 import Web from "../Web";
 
-const WebPane = ({ entries }: GenericPaneProps) => {
+const WebPane = ({ entries, className }: GenericPaneProps) => {
   return (
     <Pane
       title="Who votes who?"
-      description="Number of times a pair has voted for eachother"
+      description="Times each pair has voted for each other, thicker is more"
+      className={className}
     >
-      <div className="max-md:w-96 flex items-center justify-center">
-        <div className="max-md:scale-75">
-          <Web entries={entries} />
-        </div>
-      </div>
+      <Web entries={entries} />
     </Pane>
   );
 };

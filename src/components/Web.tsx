@@ -1,3 +1,4 @@
+import { NAME_FILL } from "../colors";
 import type { GenericPaneProps, Name } from "../types";
 
 const WIDTH = 460;
@@ -14,6 +15,7 @@ type Edge = {
   target: Name;
   label: string;
   color: string;
+  width: number;
 };
 
 const nodes: Node[] = [
@@ -24,20 +26,19 @@ const nodes: Node[] = [
   { id: "Souren", x: 40, y: 240 - 60 },
 ];
 
-let edges: Edge[] = [];
-
 const getNodeById = (id: string) => nodes.find((n) => n.id === id)!;
 
 const Web = ({ entries }: GenericPaneProps) => {
   // e.g. {AndrewKen: 4, ArtomKen: 2}
   // lex. order
-  let counts: Record<string, number> = {};
+  const edges: Edge[] = [];
+  const counts: Record<string, number> = {};
   for (let i = 0; i < entries.length; i += 4) {
-    let thisWeek = entries.slice(i, i + 4);
-    let allNames = nodes.map((x) => x.id);
+    const thisWeek = entries.slice(i, i + 4);
+    const allNames = nodes.map((x) => x.id);
     // find missing person for the week
     const judge = allNames.find(
-      (x) => thisWeek.map((x) => x.name).indexOf(x) === -1
+      (x) => thisWeek.map((x) => x.name).indexOf(x) === -1,
     );
     const winner = thisWeek.find((x) => x.winner)?.name;
     if (!judge || !winner) continue;
@@ -49,6 +50,7 @@ const Web = ({ entries }: GenericPaneProps) => {
     counts[`${judge}${winner}`] = (counts[`${judge}${winner}`] || 0) + 1;
   }
 
+  const maxCount = Math.max(1, ...Object.values(counts));
   // create all edges (nodes is already in lex. order)
   for (let i = 0; i < nodes.length; i++) {
     for (let j = i; j < nodes.length; j++) {
@@ -58,12 +60,16 @@ const Web = ({ entries }: GenericPaneProps) => {
         source: nodes[i].id,
         target: nodes[j].id,
         label: c.toString(),
-        color: "white",
+        color: "var(--color-zinc-500)",
+        width: 1 + (c / maxCount) * 6,
       });
     }
   }
   return (
-    <svg width={WIDTH} height={HEIGHT}>
+    <svg
+      viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
+      className="w-full max-w-[460px] mx-auto block"
+    >
       {/* Edges */}
       {edges.map((edge, i) => {
         const src = getNodeById(edge.source);
@@ -84,7 +90,13 @@ const Web = ({ entries }: GenericPaneProps) => {
 
         return (
           <g key={i}>
-            <path d={path} fill="none" stroke={edge.color} strokeWidth={2} />
+            <path
+              d={path}
+              fill="none"
+              stroke={edge.color}
+              strokeWidth={edge.width}
+              strokeLinecap="round"
+            />
             <rect
               x={mx + dx / 2 - 10}
               y={my + dy / 2 - 13}
@@ -96,7 +108,7 @@ const Web = ({ entries }: GenericPaneProps) => {
               x={mx + dx / 2}
               y={my + dy / 2}
               textAnchor="middle"
-              fill={edge.color}
+              fill="var(--color-zinc-200)"
               fontSize={12}
               fontWeight="bold"
             >
@@ -115,7 +127,7 @@ const Web = ({ entries }: GenericPaneProps) => {
             y={node.y + 5}
             textAnchor="middle"
             fontWeight="bold"
-            fill="white"
+            fill={NAME_FILL[node.id]}
           >
             {node.id}
           </text>
