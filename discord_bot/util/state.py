@@ -1,3 +1,4 @@
+import asyncio
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from discord.ext import commands
@@ -16,6 +17,8 @@ class State:
     def __init__(self):
         self.submission_date = None
         self.submissions: submissions_map = dict()
+        # (submissions it was computed for, task), started once everyone has submitted
+        self.guess: tuple[submissions_map, asyncio.Task] | None = None
 
     def get_date_today(self):
         return datetime.now(ZoneInfo("America/New_York")).date()

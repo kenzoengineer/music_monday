@@ -9,6 +9,7 @@ import discord
 from discord.ext import commands
 
 from util.embeds import Embeds
+from util.guesser import Guess, guess_week
 from util.publish import closest_monday, publish_week
 from util.spotify import fetch_track
 
@@ -29,14 +30,18 @@ class JudgeView(discord.ui.View):
         super().__init__(timeout=None)
         self.songs = songs
         for idx, userId in enumerate(userIds):
-            self.add_item(SongButton(str(idx + 1), userId, songs))
+            self.add_item(SongButton(str(idx + 1), userId, songs, userIds))
 
 
 class SongButton(discord.ui.Button):
-    def __init__(self, label: str, key: str, songs: dict[str, str]):
+    def __init__(
+        self, label: str, key: str, songs: dict[str, str], order: list[str]
+    ):
         super().__init__(label=label, style=discord.ButtonStyle.primary)
         self.index = key
         self.songs = songs
+        # the shuffled order songs were listed in by /submissions
+        self.order = order
 
     async def callback(self, interaction: discord.Interaction):
         await interaction.response.send_message(
@@ -67,9 +72,52 @@ class SongButton(discord.ui.Button):
         await interaction.channel.send(content=f"```csv\n{buf.getvalue()}```")
         self.view.stop()
 
+        await _post_guess(interaction, self.songs, self.order, str(monday))
+
         task = asyncio.create_task(_publish(rows, monday, interaction.channel))
         _background_tasks.add(task)
         task.add_done_callback(_background_tasks.discard)
+
+
+WORD_NUMBERS = ["one", "two", "three", "four"]
+
+
+def guess_embed(
+    guesses: list[Guess], songs: dict[str, str], order: list[str]
+) -> discord.Embed:
+    by_link = {g.link: g for g in guesses}
+    lines = []
+    for idx, uid in enumerate(order):
+        g = by_link[songs[uid]]
+        mark = "✅" if g.guessed == g.actual else "❌"
+        song = f"**{g.title}** - {g.artist}" if g.title else songs[uid]
+        lines.append(
+            f":{WORD_NUMBERS[idx]}: {song}\n{mark} {g.guessed} ({g.probability:.0%})"
+            + ("" if g.guessed == g.actual else f", was {g.actual}")
+        )
+    right = sum(g.guessed == g.actual for g in guesses)
+    return Embeds.info(
+        title="The bot's guess at who sent what",
+        body="\n\n".join(lines),
+        footer=f"{right}/{len(guesses)} right. Backtested at ~67% of songs and ~44% of full weeks.",
+    )
+
+
+async def _post_guess(
+    interaction: discord.Interaction,
+    songs: dict[str, str],
+    order: list[str],
+    week: str,
+):
+    try:
+        state = interaction.client.state
+        if state.guess and state.guess[0] == songs:
+            guesses = await state.guess[1]
+        else:
+            guesses = await guess_week(songs, ID_NAMES_MAP, week)
+        await interaction.channel.send(embed=guess_embed(guesses, songs, order))
+    except Exception as e:
+        print(f"guess failed: {e!r}")
 
 
 # asyncio only keeps weak references to tasks, hold them until they finish

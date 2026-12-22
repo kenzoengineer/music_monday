@@ -1,4 +1,6 @@
 import aiohttp
+import csv
+import asyncio
 import discord
 import io
 from discord.ext import commands
@@ -7,7 +9,9 @@ from util.state import StateBot
 from util.embeds import Embeds
 from util.history import past_submissions
 from util.spotify import ResolveError, resolve_track_id, track_id, track_link
-from util.views import JudgeView
+from util.guesser import CSV_PATH, guess_week
+from util.publish import closest_monday
+from util.views import ID_NAMES_MAP, JudgeView, guess_embed
 from util.gifs import perform_gif_overlay
 from random import shuffle
 from datetime import date, datetime, timedelta
@@ -81,6 +85,12 @@ class Commands(commands.Cog):
         self.bot.state.add_submission(interaction.user.id, track_link(tid))
 
         if self.TOTAL_SUBMISSIONS == len(self.bot.state.get_all_submissions()):
+            subs = dict(self.bot.state.get_all_submissions())
+            week = str(closest_monday(self.bot.state.get_date_today()))
+            self.bot.state.guess = (
+                subs,
+                asyncio.create_task(guess_week(subs, ID_NAMES_MAP, week)),
+            )
             await interaction.channel.send(
                 content=f"<@{self.get_judge()[1]}>, all songs have been submitted, you can now judge with `/submissions`"
             )
@@ -151,6 +161,34 @@ class Commands(commands.Cog):
         )
 
     ## debug commands
+
+    @app_commands.command(
+        name="debugpredict",
+        description="runs the who-sent-what guess on last week, only you see it (debug command)",
+    )
+    async def debugpredict(self, interaction: discord.Interaction):
+        await interaction.response.defer(ephemeral=True, thinking=True)
+        try:
+            with CSV_PATH.open(newline="") as f:
+                rows = list(csv.DictReader(f))
+            week = max(r["date"] for r in rows)
+            name_to_id = {name: uid for uid, name in ID_NAMES_MAP.items()}
+            songs = {
+                name_to_id[r["name"]]: r["song"] for r in rows if r["date"] == week
+            }
+            order = list(songs)
+            shuffle(order)
+            # guess_week leaves this week out of training
+            guesses = await guess_week(songs, ID_NAMES_MAP, week)
+            await interaction.followup.send(
+                content=f"Prediction for {week}, trained without that week:",
+                embed=guess_embed(guesses, songs, order),
+                ephemeral=True,
+            )
+        except Exception as e:
+            await interaction.followup.send(
+                embed=Embeds.error(f"debugpredict failed: {e!r}"), ephemeral=True
+            )
 
     @app_commands.command(
         name="clearall", description="clears ALL submissions (debug command)"
