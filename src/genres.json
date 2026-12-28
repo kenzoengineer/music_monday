@@ -1064,6 +1064,17 @@
     "match": "exact",
     "title": "I'm Still Standing"
   },
+  "1jJci4qxiYcOHhQR247rEU": {
+    "artist": "MGMT",
+    "deezer_artist": "MGMT",
+    "deezer_id": 536485,
+    "deezer_title": "Kids",
+    "genres": [
+      "Pop"
+    ],
+    "match": "loose",
+    "title": "Kids"
+  },
   "1kSH1ayRa78zLw5u5ML6Gd": {
     "artist": "Masayoshi Takanaka",
     "deezer_artist": "Masayoshi Takanaka",
@@ -1089,6 +1100,17 @@
     "match": "loose",
     "source": "manual",
     "title": "革命道中 - On The Way"
+  },
+  "1ofhfV90EnYhEr7Un2fWiv": {
+    "artist": "2Pac, Talent",
+    "deezer_artist": "2Pac",
+    "deezer_id": 910693,
+    "deezer_title": "Changes",
+    "genres": [
+      "Rap/Hip Hop"
+    ],
+    "match": "loose",
+    "title": "Changes"
   },
   "1p4EbJLS0jdWX3tOHdru8S": {
     "artist": "柊マグネタイト",
@@ -2068,6 +2090,17 @@
     "source": "manual",
     "title": "Feel Special"
   },
+  "3IA9LkBEVhJDOxOnh1nf8a": {
+    "artist": "BTS",
+    "deezer_artist": "BTS",
+    "deezer_id": 1573408962,
+    "deezer_title": "Butter (Holiday Remix)",
+    "genres": [
+      "Asian Music"
+    ],
+    "match": "exact",
+    "title": "Butter (Holiday Remix)"
+  },
   "3IvTwPCCjfZczCN2k4qPiH": {
     "artist": "Steely Dan",
     "deezer_artist": "Steely Dan",
@@ -2778,6 +2811,17 @@
     "match": "loose",
     "source": "manual",
     "title": "Rinki"
+  },
+  "4UjYZS6Jbt3lee27qmiNOu": {
+    "artist": "Olivia Rodrigo",
+    "deezer_artist": "Olivia Rodrigo",
+    "deezer_id": 4389891511,
+    "deezer_title": "take me home (4 christmas)",
+    "genres": [
+      "Pop"
+    ],
+    "match": "exact",
+    "title": "take me home (4 christmas)"
   },
   "4WhHNXBgRglnkjy7TMzgdh": {
     "artist": "Fujii Kaze",
